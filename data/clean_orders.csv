@@ -1,0 +1,571 @@
+order_id,order_date,customer_name,email,phone_number,region,product,category,qty,unit_price,discount,total_amount,payment_method,sales_rep,order_status
+ORD-1463,2025-03-03,James Thomas,james.thomas34@company.co.ke,+254612120384,West,Standing Desk,Furniture,2,339.88,0.25,509.82,PayPal,George Maina,Cancelled
+ORD-1178,2026-10-04,Mary Mutua,mary.mutua25@yahoo.com,+254477866032,West,Standing Desk,Furniture,1,288.33,0.1,259.5,Cash,Evans Cheruiyot,Completed
+ORD-1345,2025-03-13,Jennifer Brown,jennifer.brown5@hotmail.com,+254144152982,North,Standing Desk,Furniture,1,292.54,0.15,248.66,Bank Transfer,Bob Kariuki,In Progress
+ORD-1212,2026-02-10,Michael Njoroge,michael.njoroge41@company.co.ke,,East,Office Chair,Furniture,2,130.45,0.15,221.76,Debit Card,Diana Ruto,Shipped
+ORD-1225,2026-03-10,Jennifer Taylor,jennifer.taylor1@outlook.com,+254011686462,East,Monitor 24in,Electronics,2,161.06,0.2,257.7,PayPal,Bob Kariuki,Refunded
+ORD-1337,2026-09-05,Kevin Davis,kevin.davis91@yahoo.com,+254438119953,South,Monitor 24in,Electronics,4,161.32,0.25,483.96,PayPal,Alice Mwende,Pending
+ORD-1424,2025-05-30,Joy Brown,joy.brown62@yahoo.com,,East,USB-C Cable,Accessories,2,9.86,0.0,19.72,PayPal,Alice Mwende,Cancelled
+ORD-1012,2026-04-12,Peter Jackson,peter.jackson18@company.co.ke,+254895798687,North,Tablet,Electronics,2,293.98,0.0,587.96,M-Pesa,Evans Cheruiyot,Shipped
+ORD-1313,2026-09-06,Samuel Moore,samuel.moore17@gmail.com,+254645793897,East,USB-C Cable,Accessories,3,9.48,0.0,28.44,,Diana Ruto,Completed
+ORD-1475,2026-09-18,Jennifer Kiptoo,,+254950074189,South,Smartphone,Electronics,20,433.18,0.15,7364.06,Cash,Bob Kariuki,Shipped
+ORD-1064,2025-10-26,Collins Anderson,collins.anderson87@company.co.ke,+254342661797,East,Keyboard,Accessories,1,33.46,0.2,26.77,M-Pesa,George Maina,Cancelled
+ORD-1284,2025-01-19,Daniel Anderson,daniel.anderson73@hotmail.com,+254301027240,South,Office Chair,Furniture,3,118.31,0.2,283.94,Cash,Evans Cheruiyot,In Progress
+ORD-1438,2025-04-13,Elizabeth Njoroge,elizabeth.njoroge47@yahoo.com,+254254318328,South,Printer,Electronics,2,185.56,0.1,278.34,M-Pesa,Fiona Wambui,Completed
+ORD-1386,2025-06-09,Robert Davis,robert.davis71@company.co.ke,+254878599648,West,USB-C Cable,Accessories,2,8.6,0.05,16.34,Credit Card,Evans Cheruiyot,Cancelled
+ORD-1046,2026-02-13,Robert Moore,robert.moore64@yahoo.com,+254470168733,West,Smartphone,Electronics,1,417.18,0.1,375.46,Bank Transfer,Evans Cheruiyot,Refunded
+ORD-1174,2025-04-21,Patricia Odhiambo,patricia.odhiambo26@company.co.ke,+254848588006,North,Keyboard,Accessories,3,32.44,0.0,97.32,PayPal,Fiona Wambui,Shipped
+ORD-1286,2025-04-27,James Anderson,james.anderson70@gmail.com,+254954930596,North,Monitor 24in,Electronics,1,156.29,0.0,156.29,M-Pesa,,In Progress
+ORD-1412,2026-05-04,Elizabeth Anderson,elizabeth.anderson93@outlook.com,+254669136248,North,Smartphone,Electronics,1,447.25,0.1,402.53,PayPal,Diana Ruto,Shipped
+ORD-1019,2025-11-09,Sarah Wafula,sarah.wafula10@company.co.ke,+254936183242,East,Tablet,Electronics,1,315.76,0.05,299.97,M-Pesa,Charlie Omondi,Completed
+ORD-1291,2025-05-09,Daniel Davis,daniel.davis98@outlook.com,+254120602128,East,Office Chair,Furniture,3,123.98,0.1,334.75,PayPal,Diana Ruto,Pending
+ORD-1279,2026-04-25,Collins Kiptoo,collins.kiptoo51@outlook.com,+254767929884,East,Wireless Mouse,Accessories,2,19.28,0.05,36.63,PayPal,George Maina,Completed
+ORD-1080,2025-08-08,Jennifer Odhiambo,jennifer.odhiambo49@gmail.com,+254875985642,East,Wireless Mouse,Accessories,1,18.43,0.05,17.51,,,Shipped
+ORD-1342,,Esther Moore,esther.moore78@gmail.com,+254837490797,East,Monitor 24in,Electronics,2,155.66,0.05,295.75,Credit Card,,Completed
+ORD-1488,2025-03-17,Kevin Njoroge,njoroge.kevin54@gmail.com,+254568566706,North,Headphones,Accessories,1,59.89,0.05,56.9,Bank Transfer,Evans Cheruiyot,Completed
+ORD-1383,2026-03-30,Robert Achieng,robert.achieng22@company.co.ke,+254556434369,West,Office Chair,Furniture,1,126.36,0.05,120.04,Cash,Bob Kariuki,Completed
+ORD-1511,2025-02-21,Grace Moore,grace.moore65@outlook.com,+254373379121,West,Keyboard,Accessories,2,37.94,0.0,75.88,PayPal,Diana Ruto,Cancelled
+ORD-1466,2026-06-12,John Achieng,john.achieng78@company.co.ke,+254810539128,East,Printer,Electronics,1,205.39,0.2,164.31,M-Pesa,Evans Cheruiyot,Shipped
+ORD-1529,2025-04-14,Grace Wanjiku,grace.wanjiku46@yahoo.com,+254841715949,North,USB-C Cable,Accessories,2,9.21,0.25,13.82,Bank Transfer,Diana Ruto,Refunded
+ORD-1015,2025-09-02,Robert Anderson,robert.anderson51@company.co.ke,+254931491905,East,Headphones,Accessories,10,54.62,0.1,491.58,Bank Transfer,Charlie Omondi,Refunded
+ORD-1259,2026-04-06,Mercy Jackson,mercy.jackson84@company.co.ke,+254558685127,West,Keyboard,Accessories,3,32.81,0.0,98.43,Bank Transfer,Evans Cheruiyot,In Progress
+ORD-1251,2025-10-29,Faith Kamau,faith.kamau62@gmail.com,+254025213109,South,Printer,Electronics,20,205.69,0.05,3908.11,PayPal,Alice Mwende,Pending
+ORD-1308,2026-07-19,Collins Odhiambo,collins.odhiambo21@gmail.com,+254125427820,North,Keyboard,Accessories,1,,,34.77,M-Pesa,Alice Mwende,Pending
+ORD-1556,2025-12-22,Patricia Wanjiku,patricia.wanjiku31@gmail.com,,East,Wireless Mouse,Accessories,1,19.13,0.15,16.26,Credit Card,Evans Cheruiyot,Shipped
+ORD-1073,2025-03-28,Linda Thomas,linda.thomas10@hotmail.com,+254552696582,East,Tablet,Electronics,3,316.74,0.0,950.22,,,Completed
+ORD-1213,,Mercy Otieno,mercy.otieno99@gmail.com,+254669078263,South,Keyboard,Accessories,1,32.0,0.0,32.0,Bank Transfer,Bob Kariuki,Refunded
+ORD-1287,2025-10-22,Daniel Kiptoo,daniel.kiptoo5@company.co.ke,+254490149542,West,Tablet,Electronics,2,301.13,0.0,602.26,,George Maina,Shipped
+ORD-1522,2025-07-02,Collins Smith,collins.smith44@yahoo.com,+254607429907,West,Tablet,Electronics,1,293.45,0.15,249.43,PayPal,Evans Cheruiyot,Pending
+ORD-1334,2026-02-20,Faith Brown,faith.brown55@outlook.com,+254213711842,East,Monitor 24in,Electronics,2,147.77,0.1,265.99,Credit Card,Charlie Omondi,Completed
+ORD-1464,2026-06-30,Mary Kiptoo,mary.kiptoo40@outlook.com,,East,Webcam,Accessories,1,52.64,0.0,52.64,Bank Transfer,Alice Mwende,Refunded
+ORD-1422,2025-10-29,James Mutua,,+254617607234,South,Headphones,Accessories,3,60.22,0.05,171.63,Bank Transfer,Diana Ruto,Shipped
+ORD-1037,2025-12-11,Joy Wafula,joy.wafula48@yahoo.com,+254774688623,West,Office Chair,Furniture,1,112.34,0.0,112.34,PayPal,George Maina,Completed
+ORD-1504,2026-04-19,Peter Brown,peter.brown10@outlook.com,+254169993934,East,Keyboard,Accessories,20,37.47,0.1,674.46,Debit Card,Charlie Omondi,Completed
+ORD-1362,2026-05-15,Samuel Johnson,samuel.johnson77@gmail.com,+254525971075,East,Smartphone,Electronics,1,405.16,0.25,303.87,Debit Card,Charlie Omondi,Refunded
+ORD-1239,2025-05-01,Elizabeth Njoroge,elizabeth.njoroge39@outlook.com,,South,Monitor 24in,Electronics,1,167.62,0.2,134.1,PayPal,Alice Mwende,Completed
+ORD-1253,2026-05-04,Amina Achieng,,+254341990970,South,Wireless Mouse,Accessories,1,17.54,0.2,14.03,,Evans Cheruiyot,Shipped
+ORD-1398,,Faith Mutua,faith.mutua67@yahoo.com,+254750566186,North,Webcam,Accessories,3,50.74,0.15,129.39,M-Pesa,Alice Mwende,Pending
+ORD-1041,2025-09-17,Mary Brown,mary.brown11@company.co.ke,+254284511544,East,Laptop,Electronics,5,821.43,0.0,4107.15,PayPal,Evans Cheruiyot,Cancelled
+ORD-1451,2025-01-26,Joy Otieno,joy.otieno1@hotmail.com,+254152049980,North,Laptop,Electronics,2,847.56,0.25,1271.34,M-Pesa,George Maina,Shipped
+ORD-1312,2026-01-29,Samuel Kiptoo,samuel.kiptoo55@yahoo.com,,East,Webcam,Accessories,10,47.06,0.0,470.6,,,Completed
+ORD-1002,2025-10-28,Mercy Wafula,mercy.wafula78@gmail.com,+254327648350,South,USB-C Cable,Accessories,2,9.37,0.0,18.74,Credit Card,Charlie Omondi,Cancelled
+ORD-1445,2026-03-25,Linda Brown,linda.brown37@gmail.com,+254682509522,West,Tablet,Electronics,3,272.22,0.05,775.83,,George Maina,Cancelled
+ORD-1049,2025-11-18,Peter Kamau,peter.kamau79@outlook.com,+254484344375,North,Keyboard,Accessories,2,36.92,0.25,55.38,Credit Card,Evans Cheruiyot,Cancelled
+ORD-1207,2025-03-05,Faith Johnson,faith.johnson13@hotmail.com,+254078593110,North,Webcam,Accessories,2,44.18,0.0,88.36,Cash,Diana Ruto,Shipped
+ORD-1117,2025-02-13,Kevin Moore,kevin.moore59@yahoo.com,+254750036915,West,Standing Desk,Furniture,5,333.62,0.1,1501.29,Cash,Evans Cheruiyot,Shipped
+ORD-1075,2025-06-17,Kevin Moore,kevin.moore74@gmail.com,,,Tablet,Electronics,1,292.31,0.1,263.08,PayPal,Bob Kariuki,Completed
+ORD-1260,2026-03-24,Mercy Njoroge,mercy.njoroge28@company.co.ke,+254613715766,North,Smartphone,Electronics,20,445.7,0.0,8914.0,Cash,Evans Cheruiyot,Cancelled
+ORD-1151,2025-03-28,Robert Wafula,robert.wafula96@company.co.ke,+254366742860,West,Wireless Mouse,Accessories,4,18.91,0.1,60.51,PayPal,Bob Kariuki,Completed
+ORD-1033,2025-03-15,Grace Johnson,grace.johnson56@yahoo.com,+254645352181,West,Standing Desk,Furniture,5,332.45,0.2,1329.8,M-Pesa,Charlie Omondi,Completed
+ORD-1296,2026-05-12,Kevin Achieng,kevin.achieng77@company.co.ke,,East,Printer,Electronics,2,174.67,0.0,349.34,PayPal,Fiona Wambui,Pending
+ORD-1457,2026-07-14,Robert Smith,robert.smith55@gmail.com,,West,Headphones,Accessories,10,58.07,0.1,522.63,Credit Card,George Maina,Cancelled
+ORD-1347,,James Anderson,james.anderson7@hotmail.com,+254688285031,East,Printer,Electronics,2,,0.25,,Credit Card,Alice Mwende,Shipped
+ORD-1206,2025-01-26,Collins Davis,collins.davis7@outlook.com,+254319971791,South,Office Chair,Furniture,10,130.01,0.05,1235.09,Debit Card,Bob Kariuki,Completed
+ORD-1160,2025-05-20,Faith Brown,faith.brown71@hotmail.com,,East,Monitor 24in,Electronics,1,148.07,0.0,148.07,M-Pesa,Fiona Wambui,
+ORD-1341,2025-12-15,Daniel Moore,daniel.moore19@yahoo.com,+254097768893,North,Office Chair,Furniture,1,130.95,0.1,117.85,Bank Transfer,Bob Kariuki,Cancelled
+ORD-1490,2026-10-14,Mary Thomas,mary.thomas59@outlook.com,+254505833343,,Headphones,Accessories,10,56.29,0.2,450.32,M-Pesa,Charlie Omondi,Shipped
+ORD-1533,2026-07-06,Joseph Otieno,joseph.otieno67@yahoo.com,+254112303885,North,Monitor 24in,Electronics,2,150.0,0.25,225.0,Credit Card,George Maina,Refunded
+ORD-1128,2025-07-14,Michael Mutua,michael.mutua57@hotmail.com,+254855665939,North,Headphones,Accessories,3,51.47,0.2,123.53,Cash,Evans Cheruiyot,Cancelled
+ORD-1050,2025-12-20,Joy Kamau,joy.kamau7@yahoo.com,,East,Monitor 24in,Electronics,10,146.53,0.25,1098.97,Bank Transfer,,Pending
+ORD-1335,2026-02-12,Lucy Brown,lucy.brown29@hotmail.com,+254289634064,South,Webcam,Accessories,1,43.36,0.15,36.86,PayPal,Bob Kariuki,Pending
+ORD-1085,2026-10-03,Joseph Anderson,joseph.anderson57@outlook.com,+254490211586,West,Laptop,Electronics,1,873.49,0.1,873.49,PayPal,Diana Ruto,Shipped
+ORD-1227,2026-01-15,Samuel Wilson,samuel.wilson90@outlook.com,,North,Keyboard,Accessories,10,36.16,0.2,289.28,M-Pesa,Alice Mwende,Shipped
+ORD-1551,2025-12-19,Faith Smith,,+254304660012,East,Smartphone,Electronics,1,385.95,0.0,200.57,Credit Card,Diana Ruto,Completed
+ORD-1471,2026-07-02,Collins Jackson,collins.jackson76@outlook.com,+254197609320,South,Office Chair,Furniture,1,122.57,0.0,122.57,PayPal,George Maina,Shipped
+ORD-1056,2025-11-25,Linda Njoroge,linda.njoroge53@company.co.ke,+254873342708,North,Webcam,Accessories,2,47.17,0.1,84.91,PayPal,Fiona Wambui,In Progress
+ORD-1548,2026-02-20,James Smith,,+254548186746,South,Smartphone,Electronics,2,441.25,0.0,882.5,M-Pesa,Fiona Wambui,Pending
+ORD-1203,2025-11-22,Samuel Wilson,samuel.wilson98@company.co.ke,,East,Tablet,Electronics,2,284.76,0.15,484.09,Credit Card,Alice Mwende,Shipped
+ORD-1232,2025-06-01,Grace Taylor,grace.taylor23@hotmail.com,+254176475011,South,Wireless Mouse,Accessories,5,16.55,0.1,62.06,Bank Transfer,Bob Kariuki,Shipped
+ORD-1233,2026-05-07,David Wanjiku,david.wanjiku9@company.co.ke,+254131292087,East,Wireless Mouse,Accessories,2,19.8,0.2,31.68,Cash,George Maina,Pending
+ORD-1121,2026-01-01,Amina Anderson,amina.anderson40@company.co.ke,+254400825478,South,Printer,Electronics,10,191.84,0.1,1918.4,PayPal,Diana Ruto,Pending
+ORD-1130,2026-08-14,Patricia Wafula,patricia.wafula40@gmail.com,+254925832067,North,Laptop,Electronics,3,862.97,0.0,2588.91,PayPal,Alice Mwende,Completed
+ORD-1518,2025-03-07,Mary Njoroge,mary.njoroge79@hotmail.com,+254981283180,East,Monitor 24in,Electronics,2,169.47,0.0,338.94,Credit Card,Diana Ruto,Completed
+ORD-1264,2025-01-24,Lucy Mutua,lucy.mutua25@company.co.ke,+254461994237,North,Keyboard,Accessories,5,32.3,0.05,153.42,Cash,Fiona Wambui,Shipped
+ORD-1197,2026-08-10,Samuel Kamau,samuel.kamau67@hotmail.com,+254976776228,East,Printer,Electronics,3,175.0,0.05,498.75,M-Pesa,Charlie Omondi,Pending
+ORD-1355,2025-11-07,Patricia Thomas,,+254720957992,South,Wireless Mouse,Accessories,1,16.63,0.2,13.3,Bank Transfer,Diana Ruto,Completed
+ORD-1246,2025-11-29,John Thomas,john.thomas84@company.co.ke,,North,Wireless Mouse,Accessories,2,18.4,0.15,31.28,Cash,George Maina,Completed
+ORD-1395,2025-10-12,Michael Mwangi,michael.mwangi76@hotmail.com,+254607984870,East,Laptop,Electronics,3,885.93,0.15,2259.12,M-Pesa,Evans Cheruiyot,Cancelled
+ORD-1054,2026-08-16,John Johnson,john.johnson88@gmail.com,+254251286823,,Tablet,Electronics,1,329.65,0.0,329.65,PayPal,George Maina,Shipped
+ORD-1269,2026-05-22,Mary Brown,mary.brown50@outlook.com,+254836314624,North,Keyboard,Accessories,2,34.2,0.25,51.3,Debit Card,Alice Mwende,Completed
+ORD-1461,2025-02-18,Elizabeth Achieng,elizabeth.achieng74@gmail.com,+254533890623,West,Webcam,Accessories,5,50.74,0.2,202.96,Debit Card,George Maina,In Progress
+ORD-1303,2026-06-19,Sarah Achieng,sarah.achieng86@company.co.ke,+254138666754,South,Headphones,Accessories,3,60.13,0.25,135.29,Bank Transfer,Alice Mwende,In Progress
+ORD-1440,2026-07-22,Linda Wanjiku,linda.wanjiku24@outlook.com,+254993621659,West,Printer,Electronics,5,198.29,0.0,991.45,Credit Card,Bob Kariuki,In Progress
+ORD-1140,2026-04-28,Robert Wanjiku,robert.wanjiku80@hotmail.com,+254978772934,,Monitor 24in,Electronics,1,157.24,0.05,149.38,M-Pesa,Evans Cheruiyot,Shipped
+ORD-1263,2025-04-20,Robert Njoroge,robert.njoroge24@yahoo.com,+254990155799,,Wireless Mouse,Accessories,1,17.98,0.15,15.28,Debit Card,Charlie Omondi,Shipped
+ORD-1194,2025-01-07,Linda Anderson,linda.anderson57@gmail.com,,East,Printer,Electronics,1,181.11,0.2,144.89,PayPal,George Maina,Completed
+ORD-1552,2025-07-25,Robert Jackson,robert.jackson19@yahoo.com,+254346019153,North,Webcam,Accessories,2,46.57,0.0,93.14,Bank Transfer,Fiona Wambui,Pending
+ORD-1127,2026-08-28,David Johnson,johnson.david68@outlook.com,,West,Headphones,Accessories,3,49.64,0.05,141.47,Credit Card,George Maina,Cancelled
+ORD-1105,2025-09-22,Peter Achieng,peter.achieng98@outlook.com,,North,Office Chair,Furniture,2,108.41,0.0,216.82,M-Pesa,George Maina,Completed
+ORD-1131,2025-12-11,John Anderson,john.anderson42@company.co.ke,,,Laptop,Electronics,2,809.63,0.2,1295.41,PayPal,Bob Kariuki,Refunded
+ORD-1193,2025-12-15,Brian Johnson,,+254135247871,North,Printer,Electronics,1,176.74,0.0,176.74,Credit Card,Alice Mwende,Cancelled
+ORD-1062,2026-08-23,Samuel Achieng,samuel.achieng72@company.co.ke,+254015819956,North,Headphones,Accessories,1,52.21,0.0,52.21,M-Pesa,Alice Mwende,Pending
+ORD-1219,2025-04-04,James Taylor,james.taylor16@company.co.ke,,South,Laptop,Electronics,10,797.67,0.0,797.67,Credit Card,Bob Kariuki,Completed
+ORD-1248,2025-04-19,Daniel Wilson,daniel.wilson19@company.co.ke,+254366254361,South,Smartphone,Electronics,1,418.36,0.25,313.77,Cash,Evans Cheruiyot,Completed
+ORD-1199,2025-05-16,Joy Kamau,joy.kamau91@yahoo.com,+254481813989,East,Standing Desk,Furniture,4,320.37,0.0,1281.48,M-Pesa,Diana Ruto,Completed
+ORD-1290,2026-01-26,Joy Otieno,joy.otieno30@outlook.com,+254137651588,North,Keyboard,Accessories,2,38.48,0.2,61.57,Cash,Charlie Omondi,Shipped
+ORD-1156,2025-01-17,Mary Wilson,,+254179291117,South,Tablet,Electronics,1,277.09,0.25,207.82,Cash,Fiona Wambui,In Progress
+ORD-1410,2025-02-24,Lucy Mwangi,lucy.mwangi29@yahoo.com,,North,Keyboard,Accessories,4,33.18,0.0,132.72,Bank Transfer,Diana Ruto,Cancelled
+ORD-1568,2025-01-12,Mary Njoroge,mary.njoroge5@hotmail.com,+254540259985,East,Keyboard,Accessories,1,37.35,0.0,37.35,Cash,Evans Cheruiyot,Refunded
+ORD-1391,2026-01-07,Peter Achieng,peter.achieng51@company.co.ke,+254343925295,North,USB-C Cable,Accessories,1,8.54,0.25,6.4,Credit Card,Charlie Omondi,
+ORD-1172,2025-10-16,Jennifer Thomas,jennifer.thomas64@yahoo.com,+254801571647,East,Tablet,Electronics,1,282.84,0.25,212.13,PayPal,Charlie Omondi,Cancelled
+ORD-1032,2026-03-11,Kevin Wafula,kevin.wafula38@outlook.com,,West,Monitor 24in,Electronics,1,160.4,0.15,136.34,Cash,Charlie Omondi,Cancelled
+ORD-1371,2026-07-12,Jennifer Moore,jennifer.moore12@company.co.ke,+254557782058,East,USB-C Cable,Accessories,3,9.07,0.15,23.13,Bank Transfer,Fiona Wambui,Shipped
+ORD-1030,2026-03-17,Faith Davis,faith.davis72@hotmail.com,+254656049451,West,Standing Desk,Furniture,2,324.24,0.15,551.21,Cash,Charlie Omondi,Shipped
+ORD-1350,2026-05-06,Patricia Wanjiku,patricia.wanjiku44@yahoo.com,+254257306624,South,Office Chair,Furniture,1,126.3,0.0,126.3,PayPal,Fiona Wambui,Refunded
+ORD-1252,2026-04-27,Peter Wilson,peter.wilson91@outlook.com,+254418623690,North,Webcam,Accessories,3,45.95,0.0,137.85,Bank Transfer,George Maina,Refunded
+ORD-1483,2025-01-06,Mercy Thomas,mercy.thomas42@company.co.ke,+254129964260,North,Office Chair,Furniture,2,113.83,0.0,227.66,M-Pesa,Evans Cheruiyot,Completed
+ORD-1541,2025-05-28,Robert Odhiambo,robert.odhiambo34@gmail.com,+254326118900,South,Standing Desk,Furniture,1,324.27,0.25,243.2,M-Pesa,Charlie Omondi,Completed
+ORD-1222,2025-07-29,Robert Otieno,robert.otieno47@gmail.com,+254768962706,North,Printer,Electronics,4,206.41,,,Credit Card,Bob Kariuki,Cancelled
+ORD-1257,2025-10-13,Faith Johnson,faith.johnson19@gmail.com,+254476834201,West,Standing Desk,Furniture,1,292.24,0.0,292.24,PayPal,Diana Ruto,Shipped
+ORD-1162,2026-02-20,Jennifer Moore,,,West,Tablet,Electronics,3,321.62,0.0,964.86,M-Pesa,Charlie Omondi,Pending
+ORD-1053,2025-08-12,Joy Davis,joy.davis63@hotmail.com,+254072867908,East,Headphones,Accessories,5,50.4,0.25,189.0,PayPal,Diana Ruto,
+ORD-1325,,Linda Odhiambo,,+254445056658,East,Monitor 24in,Electronics,2,153.8,0.15,261.46,PayPal,Bob Kariuki,Pending
+ORD-1031,2026-01-12,Patricia Odhiambo,,+254675254599,East,Office Chair,Furniture,4,131.39,0.0,525.56,Bank Transfer,,In Progress
+ORD-1125,2026-09-26,Amina Johnson,amina.johnson63@gmail.com,+254873928557,South,Webcam,Accessories,1,48.35,0.0,48.35,Bank Transfer,Charlie Omondi,Refunded
+ORD-1038,,Patricia Njoroge,patricia.njoroge13@outlook.com,+254220472779,West,Wireless Mouse,Accessories,1,19.46,0.0,19.46,M-Pesa,Diana Ruto,Shipped
+ORD-1169,2025-05-30,Amina Kiptoo,amina.kiptoo42@hotmail.com,+254445189520,West,Wireless Mouse,Accessories,2,16.39,0.15,27.86,PayPal,George Maina,Completed
+ORD-1500,2025-08-05,Sarah Wilson,sarah.wilson26@gmail.com,+254696789760,North,Standing Desk,Furniture,2,290.46,0.1,435.69,Credit Card,Fiona Wambui,Pending
+ORD-1509,2025-07-23,Michael Kamau,michael.kamau59@company.co.ke,,North,Wireless Mouse,Accessories,3,17.04,0.0,51.12,Cash,,Shipped
+ORD-1396,2026-04-20,Joseph Jackson,joseph.jackson1@company.co.ke,+254488608490,East,USB-C Cable,Accessories,4,8.5,0.1,30.6,Bank Transfer,Bob Kariuki,Pending
+ORD-1416,2025-12-15,Mary Njoroge,mary.njoroge13@gmail.com,,South,Laptop,Electronics,20,814.53,0.05,15476.07,PayPal,Bob Kariuki,Completed
+ORD-1230,2026-07-03,Michael Achieng,michael.achieng77@gmail.com,+254149737460,South,USB-C Cable,Accessories,4,9.54,0.0,38.16,M-Pesa,Charlie Omondi,Completed
+ORD-1515,2026-01-13,Sarah Mwangi,sarah.mwangi93@hotmail.com,+254206615498,South,Monitor 24in,Electronics,1,154.32,0.2,123.46,Cash,George Maina,In Progress
+ORD-1344,2025-07-05,James Anderson,james.anderson83@outlook.com,+254184090805,West,USB-C Cable,Accessories,1,9.8,0.2,7.84,,Bob Kariuki,
+ORD-1240,2026-02-25,Patricia Anderson,patricia.anderson15@yahoo.com,,East,Webcam,Accessories,1,47.72,0.15,40.56,Credit Card,Fiona Wambui,In Progress
+ORD-1122,2026-09-04,Linda Smith,linda.smith84@outlook.com,+254631224179,South,Keyboard,Accessories,2,35.42,0.2,56.67,PayPal,,Completed
+ORD-1159,2026-01-08,Elizabeth Brown,elizabeth.brown30@outlook.com,+254136363179,North,USB-C Cable,Accessories,3,9.7,0.25,21.82,Debit Card,Evans Cheruiyot,Cancelled
+ORD-1093,2025-11-26,Joy Mutua,joy.mutua44@yahoo.com,+254326033230,East,Webcam,Accessories,1,50.24,0.05,47.73,Bank Transfer,Charlie Omondi,In Progress
+ORD-1189,2025-12-30,David Jackson,david.jackson28@yahoo.com,+254941680061,South,Printer,Electronics,1,199.14,0.25,149.35,PayPal,Diana Ruto,Shipped
+ORD-1373,2026-02-20,Elizabeth Brown,elizabeth.brown39@yahoo.com,+254799070755,North,Smartphone,Electronics,10,394.04,0.0,3940.4,PayPal,Evans Cheruiyot,Cancelled
+ORD-1542,2025-06-02,Daniel Achieng,daniel.achieng41@hotmail.com,,North,Webcam,Accessories,1,52.17,0.0,49.57,Credit Card,Alice Mwende,Refunded
+ORD-1415,2025-10-26,Mercy Achieng,mercy.achieng38@outlook.com,+254880315388,South,USB-C Cable,Accessories,4,9.66,0.0,38.64,Credit Card,Alice Mwende,Completed
+ORD-1023,2025-02-14,Amina Anderson,amina.anderson10@yahoo.com,+254596158657,West,Office Chair,Furniture,2,123.93,0.0,247.86,Bank Transfer,Bob Kariuki,Pending
+ORD-1077,2025-01-25,Linda Thomas,,,West,Tablet,Electronics,5,327.06,0.0,1635.3,Credit Card,Fiona Wambui,Pending
+ORD-1234,2025-02-05,John Wanjiku,john.wanjiku69@hotmail.com,+254030324329,South,USB-C Cable,Accessories,10,8.41,0.0,84.1,M-Pesa,Evans Cheruiyot,Pending
+ORD-1018,2025-10-08,Mary Johnson,mary.johnson81@hotmail.com,+254941318699,North,Tablet,Electronics,10,308.27,0.25,2312.02,Debit Card,George Maina,Cancelled
+ORD-1491,2026-05-27,Grace Smith,smith.grace56@yahoo.com,+254466986163,East,Tablet,Electronics,1,321.81,0.2,257.45,PayPal,,Shipped
+ORD-1104,2025-07-17,Amina Mutua,amina.mutua96@gmail.com,,,Smartphone,Electronics,1,458.33,0.0,458.33,M-Pesa,Fiona Wambui,Pending
+ORD-1433,2025-07-10,Mercy Davis,mercy.davis98@hotmail.com,+254725629269,West,Wireless Mouse,Accessories,3,18.86,0.1,50.92,Bank Transfer,Fiona Wambui,Pending
+ORD-1516,2026-07-06,Joy Johnson,joy.johnson69@company.co.ke,+254019185488,North,Headphones,Accessories,2,58.86,0.0,117.72,M-Pesa,Evans Cheruiyot,
+ORD-1034,2025-05-30,David Brown,david.brown57@company.co.ke,+254905814770,West,Wireless Mouse,Accessories,4,18.56,0.1,74.24,M-Pesa,Fiona Wambui,Shipped
+ORD-1472,2026-08-15,Daniel Mwangi,mwangi.daniel63@yahoo.com,+254118824199,East,Monitor 24in,Electronics,20,161.71,0.0,3234.2,Credit Card,Charlie Omondi,Cancelled
+ORD-1293,2025-04-10,Linda Njoroge,linda.njoroge63@outlook.com,+254449134213,East,Laptop,Electronics,5,917.54,0.2,1468.06,,Charlie Omondi,Pending
+ORD-1289,2026-06-04,Faith Wanjiku,faith.wanjiku21@gmail.com,+254290193588,North,Keyboard,Accessories,1,35.49,0.2,28.39,PayPal,Diana Ruto,Completed
+ORD-1417,2026-02-21,Mary Otieno,mary.otieno76@gmail.com,+254182980365,West,Headphones,Accessories,4,54.96,0.15,186.86,Cash,Bob Kariuki,Cancelled
+ORD-1116,2025-08-14,Samuel Davis,samuel.davis95@company.co.ke,+254433339521,East,Office Chair,Furniture,10,120.4,0.0,1204.0,PayPal,Fiona Wambui,Shipped
+ORD-1468,2026-07-17,Kevin Smith,kevin.smith60@company.co.ke,,North,Wireless Mouse,Accessories,10,18.24,0.0,182.4,M-Pesa,Alice Mwende,Refunded
+ORD-1380,2026-03-11,Samuel Brown,samuel.brown24@outlook.com,+254536749785,East,Wireless Mouse,Accessories,4,18.68,0.05,70.98,PayPal,Bob Kariuki,Completed
+ORD-1231,2025-07-03,Kevin Achieng,kevin.achieng7@hotmail.com,+254729277423,West,Webcam,Accessories,5,44.73,0.0,223.65,Credit Card,Evans Cheruiyot,Completed
+ORD-1372,2025-05-23,Michael Achieng,michael.achieng67@company.co.ke,+254956137230,North,Office Chair,Furniture,5,131.77,0.0,658.85,Debit Card,George Maina,Pending
+ORD-1014,2026-02-03,Amina Achieng,amina.achieng36@company.co.ke,+254417080531,West,Standing Desk,Furniture,5,339.8,0.0,1699.0,Cash,Diana Ruto,
+ORD-1118,2025-12-18,Brian Mwangi,brian.mwangi61@yahoo.com,+254728857448,West,Keyboard,Accessories,2,36.77,0.15,62.51,Credit Card,George Maina,Refunded
+ORD-1450,2025-01-31,Michael Wanjiku,michael.wanjiku90@yahoo.com,,West,USB-C Cable,Accessories,1,9.31,0.05,8.84,Credit Card,Charlie Omondi,Shipped
+ORD-1309,2025-09-16,Collins Moore,collins.moore97@hotmail.com,+254014257627,North,Standing Desk,Furniture,3,297.61,0.05,848.19,Cash,Fiona Wambui,Pending
+ORD-1183,2026-03-22,Joy Kiptoo,,+254735971072,East,Standing Desk,Furniture,1,323.24,0.05,307.08,Cash,Diana Ruto,Shipped
+ORD-1134,,Mercy Odhiambo,,+254832482629,South,Laptop,Electronics,10,926.35,0.05,8800.32,M-Pesa,Diana Ruto,Completed
+ORD-1547,2025-11-23,David Taylor,,+254346739190,South,Tablet,Electronics,5,280.09,0.0,1400.45,Bank Transfer,Bob Kariuki,Completed
+ORD-1429,2026-05-20,Esther Jackson,esther.jackson24@yahoo.com,,West,Webcam,Accessories,2,49.74,0.0,99.48,Credit Card,Alice Mwende,Completed
+ORD-1317,2026-05-30,Daniel Thomas,daniel.thomas25@company.co.ke,+254299819960,South,Office Chair,Furniture,2,119.13,0.25,178.69,PayPal,Evans Cheruiyot,Completed
+ORD-1354,2026-07-31,Joy Kamau,,+254155323415,East,Headphones,Accessories,4,51.68,0.2,165.38,PayPal,George Maina,Pending
+ORD-1025,,Faith Njoroge,faith.njoroge30@outlook.com,+254394210470,East,Office Chair,Furniture,5,110.56,0.2,442.24,Cash,Fiona Wambui,Pending
+ORD-1319,2026-07-05,Patricia Wafula,patricia.wafula97@hotmail.com,+254565237341,East,Printer,Electronics,1,187.66,0.0,562.98,M-Pesa,Alice Mwende,Pending
+ORD-1166,2025-05-31,Sarah Kiptoo,,+254186375998,North,Smartphone,Electronics,3,453.61,0.0,1360.83,M-Pesa,George Maina,Cancelled
+ORD-1376,2025-01-22,Esther Mutua,esther.mutua4@gmail.com,+254378584712,North,USB-C Cable,Accessories,,8.29,,18.65,,Bob Kariuki,Cancelled
+ORD-1079,2025-02-01,Grace Kiptoo,grace.kiptoo3@gmail.com,+254721510702,North,Printer,Electronics,1,188.56,0.0,188.56,Credit Card,Evans Cheruiyot,Cancelled
+ORD-1013,2026-05-12,Mercy Davis,mercy.davis99@company.co.ke,,East,Smartphone,Electronics,3,397.7,0.15,1014.13,PayPal,Diana Ruto,Completed
+ORD-1273,2025-04-26,David Mutua,david.mutua58@hotmail.com,+254245569644,South,Laptop,Electronics,1,834.75,0.05,793.01,M-Pesa,Fiona Wambui,Refunded
+ORD-1173,2025-07-13,John Anderson,john.anderson26@outlook.com,+254136749946,North,USB-C Cable,Accessories,1,9.9,0.25,7.43,PayPal,Bob Kariuki,Refunded
+ORD-1249,2026-01-05,John Johnson,john.johnson1@gmail.com,+254252677119,West,Wireless Mouse,Accessories,2,17.41,0.0,34.82,PayPal,Charlie Omondi,Cancelled
+ORD-1482,2025-01-22,James Achieng,james.achieng24@outlook.com,,East,Office Chair,Furniture,4,128.32,0.15,436.29,,Bob Kariuki,Pending
+ORD-1123,2025-07-10,Patricia Njoroge,patricia.njoroge51@outlook.com,,South,Tablet,Electronics,2,270.49,0.0,540.98,M-Pesa,George Maina,Pending
+ORD-1320,2025-12-17,Elizabeth Kiptoo,elizabeth.kiptoo20@outlook.com,+254294643039,South,Standing Desk,Furniture,3,314.23,0.0,942.69,M-Pesa,Charlie Omondi,Shipped
+ORD-1149,2025-10-03,Peter Thomas,peter.thomas32@gmail.com,+254189490580,North,Laptop,Electronics,20,861.59,0.15,14647.03,PayPal,Evans Cheruiyot,Pending
+ORD-1009,2026-07-13,Mary Moore,mary.moore53@yahoo.com,+254563421607,North,Wireless Mouse,Accessories,2,16.35,0.15,27.8,M-Pesa,Bob Kariuki,Completed
+ORD-1452,2026-06-26,Kevin Davis,kevin.davis30@yahoo.com,+254623899499,West,Keyboard,Accessories,2,34.57,0.0,69.14,Credit Card,Alice Mwende,Completed
+ORD-1028,2025-04-04,Samuel Brown,samuel.brown17@yahoo.com,+254102053950,South,Headphones,Accessories,20,50.06,,,Bank Transfer,Evans Cheruiyot,Refunded
+ORD-1152,2025-04-10,Daniel Moore,daniel.moore41@yahoo.com,,East,Office Chair,Furniture,3,123.65,0.1,333.86,,,In Progress
+ORD-1369,2026-01-12,Michael Brown,michael.brown61@gmail.com,,North,Tablet,Electronics,5,274.57,0.2,1098.28,Cash,Fiona Wambui,Refunded
+ORD-1061,,Amina Smith,amina.smith7@outlook.com,+254159996504,North,Headphones,Accessories,1,58.53,0.2,46.82,Bank Transfer,George Maina,In Progress
+ORD-1333,2025-08-19,Samuel Otieno,samuel.otieno85@outlook.com,+254060320203,South,Tablet,Electronics,2,323.22,0.0,646.44,PayPal,George Maina,Shipped
+ORD-1301,2026-03-25,Patricia Johnson,patricia.johnson84@hotmail.com,+254395894773,South,Standing Desk,Furniture,1,328.8,0.25,246.6,Debit Card,Evans Cheruiyot,Refunded
+ORD-1403,2026-09-12,Kevin Smith,kevin.smith36@yahoo.com,+254310615372,South,Office Chair,Furniture,2,125.92,0.0,251.84,PayPal,Alice Mwende,Shipped
+ORD-1302,2025-01-11,Amina Taylor,amina.taylor37@outlook.com,+254945964883,South,Standing Desk,Furniture,1,339.57,0.1,305.61,Cash,Charlie Omondi,Completed
+ORD-1008,2025-03-12,Linda Moore,linda.moore63@hotmail.com,+254016400524,East,Standing Desk,Furniture,4,322.62,0.0,1290.48,Bank Transfer,,Completed
+ORD-1375,2025-02-19,David Jackson,david.jackson99@yahoo.com,+254359737112,South,Printer,Electronics,2,205.29,0.1,369.52,PayPal,Diana Ruto,Cancelled
+ORD-1167,2025-01-13,Elizabeth Moore,elizabeth.moore97@hotmail.com,,West,Standing Desk,Furniture,5,284.43,0.25,1066.61,Bank Transfer,George Maina,Completed
+ORD-1081,2025-08-27,Jennifer Wanjiku,jennifer.wanjiku91@gmail.com,+254929378427,South,Keyboard,Accessories,1,37.21,0.0,37.21,Credit Card,Fiona Wambui,
+ORD-1161,2025-09-10,Linda Wilson,linda.wilson97@hotmail.com,+254325431074,North,Keyboard,Accessories,5,35.64,0.0,178.2,Credit Card,Alice Mwende,Completed
+ORD-1470,,Faith Otieno,faith.otieno42@hotmail.com,+254949708905,West,Tablet,Electronics,1,295.97,0.2,236.78,Bank Transfer,Bob Kariuki,Cancelled
+ORD-1353,2025-11-30,Samuel Achieng,samuel.achieng70@gmail.com,+254960335826,South,Printer,Electronics,1,179.24,0.05,170.28,,Charlie Omondi,Pending
+ORD-1316,2025-06-09,Joseph Jackson,joseph.jackson99@yahoo.com,+254686536945,East,USB-C Cable,Accessories,2,8.85,0.0,17.7,Bank Transfer,Alice Mwende,Cancelled
+ORD-1507,2026-08-11,Joseph Brown,joseph.brown5@yahoo.com,+254742463104,East,Monitor 24in,Electronics,3,161.68,0.05,460.79,Bank Transfer,Bob Kariuki,In Progress
+ORD-1385,2026-02-24,Elizabeth Mwangi,elizabeth.mwangi16@hotmail.com,+254522823052,East,Keyboard,Accessories,5,35.85,0.0,179.25,Debit Card,,Refunded
+ORD-1469,2026-01-31,Patricia Smith,patricia.smith83@hotmail.com,+254695100307,East,Monitor 24in,Electronics,1,173.64,0.1,156.28,,Alice Mwende,Shipped
+ORD-1004,2025-07-02,Lucy Wanjiku,lucy.wanjiku11@gmail.com,+254822782489,South,Monitor 24in,Electronics,4,160.25,0.05,964.49,M-Pesa,Bob Kariuki,In Progress
+ORD-1280,,James Mwangi,,,East,Webcam,Accessories,1,52.17,0.25,39.13,M-Pesa,,Refunded
+ORD-1370,2025-03-06,Collins Kamau,,+254337009687,West,Office Chair,Furniture,2,108.72,0.25,244.62,,Bob Kariuki,Refunded
+ORD-1447,2026-09-27,Mary Kiptoo,,,West,Smartphone,Electronics,2,450.41,0.0,900.82,Debit Card,Fiona Wambui,In Progress
+ORD-1188,2025-04-03,Joy Taylor,joy.taylor39@company.co.ke,+254438649081,North,Headphones,Accessories,1,56.44,0.0,56.44,Credit Card,Alice Mwende,Pending
+ORD-1352,2026-04-06,Collins Davis,collins.davis56@gmail.com,+254768362536,West,Headphones,Accessories,1,60.28,0.25,45.21,PayPal,Charlie Omondi,Cancelled
+ORD-1314,2025-12-12,Mercy Njoroge,mercy.njoroge36@company.co.ke,+254480962440,West,Laptop,Electronics,1,891.95,0.0,891.95,Cash,Alice Mwende,In Progress
+ORD-1250,2025-12-28,Amina Anderson,amina.anderson74@hotmail.com,+254313503058,South,Tablet,Electronics,20,306.1,0.15,5203.7,PayPal,Diana Ruto,Completed
+ORD-1449,2026-04-04,Patricia Kamau,patricia.kamau63@outlook.com,+254213009625,West,Tablet,Electronics,1,290.56,0.0,290.56,PayPal,Charlie Omondi,Refunded
+ORD-1120,2025-10-05,Faith Moore,,+254114921643,North,Printer,Electronics,10,186.73,0.0,1867.3,Credit Card,Diana Ruto,Completed
+ORD-1177,2026-08-11,Grace Davis,grace.davis80@outlook.com,+254820829737,East,Smartphone,Electronics,3,426.57,,,M-Pesa,Evans Cheruiyot,Shipped
+ORD-1072,2025-05-04,Peter Kamau,peter.kamau57@yahoo.com,+254269731121,North,Keyboard,Accessories,2,36.62,0.0,73.24,PayPal,Evans Cheruiyot,In Progress
+ORD-1493,2026-02-27,Linda Kiptoo,linda.kiptoo85@outlook.com,+254687447017,West,Webcam,Accessories,5,43.49,0.0,217.45,Debit Card,Evans Cheruiyot,
+ORD-1237,2025-02-24,Collins Moore,collins.moore53@outlook.com,+254113129014,South,Keyboard,Accessories,3,34.43,0.25,77.47,PayPal,Charlie Omondi,Completed
+ORD-1348,2026-10-18,Joseph Smith,joseph.smith80@yahoo.com,+254694346066,North,Office Chair,Furniture,1,124.55,0.1,112.09,PayPal,Diana Ruto,
+ORD-1558,2026-10-06,Patricia Otieno,,+254616088197,North,Standing Desk,Furniture,1,299.94,0.0,299.94,Debit Card,Diana Ruto,Cancelled
+ORD-1513,2025-09-24,Sarah Achieng,,,,Keyboard,Accessories,5,36.68,0.0,183.4,PayPal,Evans Cheruiyot,Completed
+ORD-1540,2025-01-24,Jennifer Thomas,jennifer.thomas3@gmail.com,+254941932453,East,Wireless Mouse,Accessories,1,19.04,0.0,19.04,PayPal,Bob Kariuki,In Progress
+ORD-1419,2025-10-29,Robert Mutua,,+254083566910,East,Tablet,Electronics,1,292.01,0.0,292.01,M-Pesa,Diana Ruto,Pending
+ORD-1501,2025-03-23,Joseph Mwangi,joseph.mwangi26@outlook.com,,East,Webcam,Accessories,2,50.54,0.25,75.81,,Fiona Wambui,In Progress
+ORD-1058,2025-11-24,Michael Moore,michael.moore33@outlook.com,+254772522872,North,Laptop,Electronics,2,802.62,0.0,1605.24,M-Pesa,Diana Ruto,In Progress
+ORD-1191,2025-02-22,Amina Smith,amina.smith9@hotmail.com,+254717957602,East,Tablet,Electronics,2,294.94,0.25,442.41,Cash,Evans Cheruiyot,In Progress
+ORD-1528,2026-05-16,John Kamau,john.kamau21@company.co.ke,+254839585585,North,Tablet,Electronics,1,276.1,0.0,276.1,Bank Transfer,Fiona Wambui,Cancelled
+ORD-1256,2026-01-18,John Taylor,john.taylor60@outlook.com,+254711216636,North,Monitor 24in,Electronics,5,175.72,0.0,878.6,PayPal,Diana Ruto,Completed
+ORD-1198,2026-04-12,Kevin Johnson,kevin.johnson40@gmail.com,+254701851067,North,Printer,Electronics,2,207.17,0.2,331.47,M-Pesa,Bob Kariuki,Shipped
+ORD-1322,2026-07-21,Daniel Thomas,daniel.thomas17@gmail.com,,East,Laptop,Electronics,2,853.9,0.05,1622.41,Credit Card,Fiona Wambui,Cancelled
+ORD-1299,2026-04-15,Michael Wanjiku,michael.wanjiku58@gmail.com,+254637579145,North,Webcam,Accessories,2,46.82,0.2,74.91,Credit Card,Diana Ruto,Shipped
+ORD-1531,2026-05-10,Lucy Johnson,lucy.johnson27@yahoo.com,+254994664509,South,Headphones,Accessories,5,53.42,0.25,200.33,Credit Card,,Pending
+ORD-1361,2025-11-29,Grace Kiptoo,grace.kiptoo13@yahoo.com,+254453076248,West,Standing Desk,Furniture,2,287.81,0.2,450.29,PayPal,Bob Kariuki,Completed
+ORD-1195,2026-02-07,Joy Johnson,joy.johnson58@company.co.ke,+254997563410,West,Webcam,Accessories,1,48.72,0.1,43.85,Debit Card,Evans Cheruiyot,Pending
+ORD-1389,2026-06-03,John Kamau,john.kamau55@yahoo.com,+254301204713,South,Office Chair,Furniture,1,125.14,0.1,112.63,PayPal,Evans Cheruiyot,Cancelled
+ORD-1321,2026-02-20,Kevin Wafula,kevin.wafula20@yahoo.com,,East,USB-C Cable,Accessories,3,9.16,0.15,23.36,,Alice Mwende,Pending
+ORD-1066,2025-11-23,John Njoroge,john.njoroge51@company.co.ke,+254379660334,South,Tablet,Electronics,1,320.95,0.0,320.95,M-Pesa,Fiona Wambui,Cancelled
+ORD-1266,2025-03-09,Grace Njoroge,grace.njoroge74@yahoo.com,,West,Printer,Electronics,1,192.32,0.0,192.32,PayPal,,Completed
+ORD-1437,2025-07-02,Lucy Kamau,lucy.kamau42@gmail.com,,East,Headphones,Accessories,5,60.14,0.2,240.56,,Bob Kariuki,Completed
+ORD-1288,2025-08-12,Peter Johnson,,,North,Smartphone,Electronics,1,429.27,0.15,364.88,Credit Card,Bob Kariuki,Completed
+ORD-1557,2026-04-03,Daniel Jackson,daniel.jackson96@gmail.com,,North,Laptop,Electronics,1,902.29,0.0,902.29,Bank Transfer,Diana Ruto,Completed
+ORD-1480,2026-09-02,Daniel Johnson,daniel.johnson16@hotmail.com,+254036089411,South,Tablet,Electronics,3,310.44,0.0,931.32,Cash,Fiona Wambui,Shipped
+ORD-1086,2026-05-02,Sarah Davis,sarah.davis77@yahoo.com,+254116868548,South,Smartphone,Electronics,2,449.73,0.0,899.46,Bank Transfer,Fiona Wambui,Completed
+ORD-1306,2026-06-13,James Achieng,james.achieng60@outlook.com,+254971112125,East,Webcam,Accessories,3,43.82,0.1,131.46,M-Pesa,,Pending
+ORD-1110,2026-10-21,David Brown,david.brown81@yahoo.com,,,Wireless Mouse,Accessories,2,18.78,0.0,37.56,Cash,Alice Mwende,Refunded
+ORD-1276,2026-03-14,Faith Taylor,faith.taylor52@yahoo.com,+254870104159,North,Standing Desk,Furniture,1,313.65,0.2,250.92,PayPal,Charlie Omondi,Shipped
+ORD-1138,2025-12-10,Sarah Kamau,sarah.kamau70@company.co.ke,+254733977671,East,Wireless Mouse,Accessories,1,18.76,0.2,15.01,Cash,Charlie Omondi,Pending
+ORD-1265,2026-01-28,Peter Brown,peter.brown55@outlook.com,,,USB-C Cable,Accessories,5,9.57,0.25,35.89,Bank Transfer,Diana Ruto,Shipped
+ORD-1510,2026-07-24,Joy Odhiambo,joy.odhiambo38@yahoo.com,+254764871775,North,Wireless Mouse,Accessories,1,16.98,0.0,16.98,M-Pesa,Diana Ruto,Pending
+ORD-1255,2026-09-14,John Kamau,john.kamau98@outlook.com,+254219705466,North,Standing Desk,Furniture,1,279.93,0.1,251.94,PayPal,George Maina,Cancelled
+ORD-1040,2026-01-18,David Smith,david.smith5@company.co.ke,,East,Smartphone,Electronics,1,439.57,0.0,439.57,Bank Transfer,George Maina,Refunded
+ORD-1481,2026-09-24,Jennifer Thomas,,,South,Keyboard,Accessories,5,36.3,0.15,154.28,M-Pesa,George Maina,Pending
+ORD-1543,2025-04-02,Michael Johnson,michael.johnson15@company.co.ke,,North,Wireless Mouse,Accessories,1,16.59,0.2,13.27,Credit Card,George Maina,Cancelled
+ORD-1324,2026-05-15,James Wilson,james.wilson61@hotmail.com,+254939252362,West,Printer,Electronics,2,177.2,0.0,354.4,Bank Transfer,Charlie Omondi,Cancelled
+ORD-1503,2025-12-05,Mary Smith,mary.smith29@company.co.ke,,North,USB-C Cable,Accessories,1,8.5,0.05,8.07,,Fiona Wambui,Completed
+ORD-1147,2025-06-02,Faith Thomas,faith.thomas8@outlook.com,,East,Headphones,Accessories,2,51.65,0.15,52.52,PayPal,Evans Cheruiyot,Pending
+ORD-1426,2025-05-14,Joseph Kamau,,+254255235617,West,Printer,Electronics,4,199.34,0.25,598.02,,Evans Cheruiyot,Completed
+ORD-1022,2026-06-06,Esther Odhiambo,esther.odhiambo93@outlook.com,+254727875588,West,Standing Desk,Furniture,20,294.11,0.0,5882.2,M-Pesa,George Maina,Cancelled
+ORD-1467,2026-08-05,Sarah Taylor,sarah.taylor70@hotmail.com,+254424238397,East,Printer,Electronics,2,176.89,0.0,353.78,Credit Card,Bob Kariuki,In Progress
+ORD-1534,2026-07-06,John Odhiambo,john.odhiambo96@outlook.com,+254705326011,South,USB-C Cable,Accessories,2,9.7,0.0,19.4,Cash,George Maina,Shipped
+ORD-1329,2026-06-30,Faith Brown,,+254643350271,South,Headphones,Accessories,5,59.33,0.0,296.65,M-Pesa,Alice Mwende,Completed
+ORD-1126,2025-10-30,David Thomas,thomas.david42@outlook.com,+254181022031,North,Laptop,Electronics,4,851.01,0.0,3404.04,M-Pesa,Diana Ruto,Shipped
+ORD-1254,2025-07-19,Amina Achieng,amina.achieng92@gmail.com,+254228898572,North,Wireless Mouse,Accessories,3,16.55,0.2,39.72,PayPal,,Shipped
+ORD-1365,2025-10-19,Jennifer Jackson,jennifer.jackson97@hotmail.com,+254027112218,East,Laptop,Electronics,1,912.52,0.25,684.39,PayPal,George Maina,Cancelled
+ORD-1357,2025-12-12,Mary Odhiambo,mary.odhiambo66@outlook.com,+254652548374,South,Webcam,Accessories,2,43.97,0.0,87.94,Credit Card,Fiona Wambui,Shipped
+ORD-1226,2026-08-04,Michael Mwangi,michael.mwangi2@gmail.com,+254090138069,West,Tablet,Electronics,1,315.55,0.1,284.0,PayPal,Alice Mwende,Cancelled
+ORD-1262,2025-04-06,John Smith,john.smith99@company.co.ke,,West,Webcam,Accessories,4,44.67,0.0,178.68,,Bob Kariuki,Completed
+ORD-1052,2026-06-12,Amina Otieno,amina.otieno91@hotmail.com,,South,Smartphone,Electronics,1,,0.15,251.8,Bank Transfer,Diana Ruto,In Progress
+ORD-1524,2026-10-18,Lucy Achieng,lucy.achieng14@hotmail.com,,South,USB-C Cable,Accessories,10,8.31,0.0,83.1,M-Pesa,,Shipped
+ORD-1168,2026-01-26,Elizabeth Thomas,elizabeth.thomas4@yahoo.com,,South,Monitor 24in,Electronics,4,153.73,0.25,461.19,Bank Transfer,,Completed
+ORD-1343,2025-12-22,Kevin Kamau,kevin.kamau53@hotmail.com,+254950905911,North,USB-C Cable,Accessories,1,9.39,0.1,8.45,M-Pesa,Fiona Wambui,Completed
+ORD-1036,,Amina Otieno,amina.otieno66@company.co.ke,+254235733221,South,Wireless Mouse,Accessories,5,17.32,0.2,69.28,Bank Transfer,Fiona Wambui,Completed
+ORD-1220,2025-10-13,Mercy Wafula,wafula.mercy86@outlook.com,+254997683890,,Smartphone,Electronics,5,412.53,0.25,1546.99,M-Pesa,George Maina,Completed
+ORD-1560,2025-09-23,Grace Anderson,grace.anderson19@outlook.com,,North,Standing Desk,Furniture,3,301.1,0.2,722.64,,Fiona Wambui,Completed
+ORD-1430,2025-03-16,Sarah Kamau,,+254869484249,East,Office Chair,Furniture,10,126.12,0.0,1261.2,Bank Transfer,George Maina,Cancelled
+ORD-1150,2025-10-24,Jennifer Johnson,jennifer.johnson33@outlook.com,+254401929275,North,Headphones,Accessories,3,57.5,0.1,155.25,Credit Card,Bob Kariuki,Cancelled
+ORD-1431,2026-04-08,Mercy Thomas,mercy.thomas9@hotmail.com,+254779876829,South,Laptop,Electronics,3,840.04,0.15,2142.1,M-Pesa,Diana Ruto,Cancelled
+ORD-1107,2025-03-13,Michael Wilson,michael.wilson60@company.co.ke,+254781291428,East,USB-C Cable,Accessories,3,8.65,0.0,25.95,Credit Card,Charlie Omondi,In Progress
+ORD-1443,2025-07-26,James Odhiambo,james.odhiambo96@hotmail.com,,North,Keyboard,Accessories,5,36.02,0.15,153.09,M-Pesa,Fiona Wambui,Pending
+ORD-1017,2026-05-03,Mercy Anderson,mercy.anderson16@outlook.com,+254233749894,East,Laptop,Electronics,1,802.67,0.05,762.54,Credit Card,Charlie Omondi,Completed
+ORD-1216,2025-11-14,Peter Anderson,peter.anderson45@company.co.ke,+254469263296,East,Headphones,Accessories,10,55.96,0.25,419.7,Bank Transfer,Evans Cheruiyot,Completed
+ORD-1432,2026-06-13,Sarah Brown,sarah.brown73@company.co.ke,+254248255442,North,Tablet,Electronics,1,308.6,0.15,262.31,Credit Card,Diana Ruto,Pending
+ORD-1549,2025-08-13,Linda Taylor,linda.taylor82@yahoo.com,+254015353466,North,Smartphone,Electronics,3,398.52,0.25,896.67,Bank Transfer,George Maina,Pending
+ORD-1525,2026-07-19,Linda Wafula,linda.wafula14@company.co.ke,+254953056418,East,Standing Desk,Furniture,1,331.99,0.0,331.99,Bank Transfer,Alice Mwende,Pending
+ORD-1538,,Faith Wanjiku,faith.wanjiku65@yahoo.com,+254987455135,North,Headphones,Accessories,1,52.99,0.05,50.34,PayPal,Fiona Wambui,Pending
+ORD-1092,2025-05-03,Samuel Achieng,samuel.achieng1@gmail.com,+254292712966,South,Office Chair,Furniture,1,128.5,0.0,128.5,Credit Card,Charlie Omondi,Completed
+ORD-1060,2026-06-24,David Moore,david.moore64@gmail.com,+254591803397,South,Office Chair,Furniture,1,131.02,0.25,98.27,Cash,Alice Mwende,Completed
+ORD-1420,,Amina Moore,amina.moore1@hotmail.com,+254354378826,West,Office Chair,Furniture,2,112.4,0.0,224.8,M-Pesa,Fiona Wambui,Cancelled
+ORD-1142,2025-08-02,Sarah Wilson,sarah.wilson48@yahoo.com,+254384215031,East,USB-C Cable,Accessories,1,8.37,0.0,8.37,Credit Card,Alice Mwende,Shipped
+ORD-1179,2026-05-13,James Johnson,james.johnson68@hotmail.com,+254391559636,West,Smartphone,Electronics,1,403.03,0.0,403.03,Cash,Evans Cheruiyot,Shipped
+ORD-1200,2026-06-29,Jennifer Smith,jennifer.smith70@gmail.com,+254412462095,,Keyboard,Accessories,2,36.44,0.25,27.33,Credit Card,Diana Ruto,Cancelled
+ORD-1555,2026-01-01,David Jackson,david.jackson30@company.co.ke,+254948821884,East,Laptop,Electronics,10,877.19,0.1,7894.71,,Diana Ruto,Completed
+ORD-1328,2025-03-19,Sarah Otieno,sarah.otieno83@yahoo.com,+254606940960,West,Smartphone,Electronics,2,445.08,0.0,890.16,M-Pesa,Fiona Wambui,Cancelled
+ORD-1071,2026-05-12,Amina Johnson,amina.johnson48@gmail.com,+254064361103,South,Webcam,Accessories,4,47.61,0.1,190.44,Bank Transfer,Charlie Omondi,
+ORD-1439,2026-10-23,James Njoroge,james.njoroge45@yahoo.com,+254584726290,South,Laptop,Electronics,2,766.38,0.0,1532.76,M-Pesa,Fiona Wambui,Cancelled
+ORD-1223,,Elizabeth Kiptoo,elizabeth.kiptoo83@outlook.com,,West,Printer,Electronics,3,173.73,0.0,521.19,Bank Transfer,Diana Ruto,Pending
+ORD-1366,2025-12-18,Joy Otieno,joy.otieno62@yahoo.com,+254322855660,South,Printer,Electronics,1,186.82,0.2,149.46,,Evans Cheruiyot,Shipped
+ORD-1339,2025-12-22,Mercy Kiptoo,mercy.kiptoo46@outlook.com,,West,Headphones,Accessories,5,49.91,0.2,199.64,M-Pesa,George Maina,Completed
+ORD-1133,2025-01-09,John Achieng,john.achieng59@hotmail.com,+254038457620,North,Webcam,Accessories,5,49.54,0.0,247.7,Cash,Evans Cheruiyot,Pending
+ORD-1413,2026-01-20,Collins Johnson,collins.johnson8@gmail.com,,South,Laptop,Electronics,3,774.02,0.05,2205.96,Credit Card,George Maina,Completed
+ORD-1512,2026-07-21,Peter Wafula,peter.wafula64@gmail.com,+254764338722,East,Smartphone,Electronics,2,,,573.24,Credit Card,Charlie Omondi,Cancelled
+ORD-1435,2025-10-28,Faith Wanjiku,faith.wanjiku90@yahoo.com,+254410527698,East,USB-C Cable,Accessories,1,8.49,0.0,8.49,Credit Card,Alice Mwende,Refunded
+ORD-1102,2025-08-19,Mercy Moore,mercy.moore1@outlook.com,+254202590947,East,Printer,Electronics,3,178.47,0.05,508.64,M-Pesa,Charlie Omondi,Completed
+ORD-1346,2026-07-16,Grace Kiptoo,grace.kiptoo67@gmail.com,+254899886834,South,Webcam,Accessories,2,46.45,0.15,78.97,Bank Transfer,Fiona Wambui,Completed
+ORD-1115,2026-06-15,James Otieno,james.otieno66@gmail.com,,East,Printer,Electronics,1,202.53,0.15,172.15,PayPal,Evans Cheruiyot,In Progress
+ORD-1076,2025-02-06,Daniel Taylor,daniel.taylor71@gmail.com,+254494937597,North,Keyboard,Accessories,2,36.54,0.1,65.77,M-Pesa,Charlie Omondi,Cancelled
+ORD-1218,2026-07-16,Samuel Davis,samuel.davis92@yahoo.com,+254370816470,,Standing Desk,Furniture,1,329.87,0.0,329.87,Debit Card,Charlie Omondi,Pending
+ORD-1405,2025-05-17,James Davis,james.davis33@outlook.com,+254899827802,North,Office Chair,Furniture,1,130.76,0.0,130.76,PayPal,Evans Cheruiyot,
+ORD-1427,2025-01-01,Grace Wanjiku,,+254502648016,South,Office Chair,Furniture,1,120.32,0.15,102.27,Cash,Charlie Omondi,Cancelled
+ORD-1217,2025-09-03,Jennifer Odhiambo,jennifer.odhiambo4@company.co.ke,+254765636004,West,Printer,Electronics,1,205.82,0.05,195.53,M-Pesa,Bob Kariuki,Completed
+ORD-1139,2025-02-20,Jennifer Kamau,jennifer.kamau47@hotmail.com,,East,USB-C Cable,Accessories,1,9.64,0.1,8.68,M-Pesa,Evans Cheruiyot,Pending
+ORD-1454,2026-06-05,James Otieno,james.otieno23@hotmail.com,,South,Office Chair,Furniture,5,115.3,0.0,576.5,Bank Transfer,Evans Cheruiyot,Pending
+ORD-1520,2026-05-29,Joseph Achieng,joseph.achieng1@gmail.com,,East,Keyboard,Accessories,1,34.89,0.0,34.89,PayPal,Bob Kariuki,Completed
+ORD-1418,2025-01-04,Joseph Brown,,+254632239982,North,Headphones,Accessories,4,50.97,0.0,203.88,PayPal,Diana Ruto,Completed
+ORD-1535,2026-05-01,Elizabeth Kamau,elizabeth.kamau27@company.co.ke,,North,USB-C Cable,Accessories,1,8.54,0.2,6.83,Bank Transfer,Alice Mwende,Shipped
+ORD-1182,2025-05-14,Joseph Taylor,joseph.taylor72@gmail.com,+254173420696,East,USB-C Cable,Accessories,2,9.67,0.0,19.34,Credit Card,George Maina,Shipped
+ORD-1502,2025-12-09,Jennifer Davis,jennifer.davis60@hotmail.com,+254676497974,North,Laptop,Electronics,1,864.64,0.15,734.94,PayPal,Fiona Wambui,Pending
+ORD-1112,2026-03-16,Linda Anderson,,,West,Office Chair,Furniture,2,127.31,0.0,254.62,PayPal,Fiona Wambui,Cancelled
+ORD-1145,2026-04-27,Linda Davis,linda.davis52@gmail.com,+254581487696,East,Headphones,Accessories,1,53.5,0.0,53.5,PayPal,Charlie Omondi,Shipped
+ORD-1067,2025-07-21,Faith Wanjiku,faith.wanjiku24@gmail.com,,West,Standing Desk,Furniture,2,318.62,0.2,509.79,Credit Card,Bob Kariuki,Completed
+ORD-1492,2025-11-10,Lucy Otieno,lucy.otieno35@gmail.com,+254404893326,East,Wireless Mouse,Accessories,4,18.35,0.15,62.39,Cash,Charlie Omondi,Shipped
+ORD-1243,2025-07-06,Mary Smith,mary.smith68@hotmail.com,+254439611291,North,Tablet,Electronics,1,287.12,0.1,258.41,Cash,Charlie Omondi,Completed
+ORD-1029,2026-01-06,Lucy Jackson,,+254985698478,West,Printer,Electronics,1,194.37,0.1,174.93,Bank Transfer,Charlie Omondi,Pending
+ORD-1358,2025-04-27,James Kamau,james.kamau81@company.co.ke,,South,Smartphone,Electronics,1,392.88,0.0,392.88,Bank Transfer,Bob Kariuki,Completed
+ORD-1057,,Faith Moore,faith.moore32@company.co.ke,+254638546785,North,Tablet,Electronics,4,273.09,0.2,873.89,PayPal,Bob Kariuki,Refunded
+ORD-1517,2025-07-01,Sarah Mutua,sarah.mutua38@yahoo.com,,East,Standing Desk,Furniture,2,311.51,0.05,591.87,Credit Card,Alice Mwende,Pending
+ORD-1550,2026-02-19,Peter Kiptoo,,+254858174527,North,Laptop,Electronics,,858.59,,772.73,Cash,George Maina,Pending
+ORD-1401,2026-08-15,Esther Thomas,esther.thomas47@company.co.ke,,North,Printer,Electronics,3,174.82,0.2,419.57,Cash,Alice Mwende,In Progress
+ORD-1020,,Esther Njoroge,esther.njoroge61@yahoo.com,+254429671756,North,Monitor 24in,Electronics,2,159.8,0.0,319.6,PayPal,Alice Mwende,In Progress
+ORD-1477,2026-03-25,David Mutua,david.mutua39@hotmail.com,+254364628055,North,Keyboard,Accessories,1,37.93,0.2,30.34,M-Pesa,,Cancelled
+ORD-1074,2026-02-12,Lucy Njoroge,lucy.njoroge40@gmail.com,+254303161799,North,Printer,Electronics,4,187.1,0.2,598.72,Credit Card,Charlie Omondi,Completed
+ORD-1271,2026-09-28,Esther Achieng,esther.achieng22@yahoo.com,,West,Smartphone,Electronics,1,447.22,0.1,402.5,Credit Card,Fiona Wambui,Completed
+ORD-1565,2026-02-07,Sarah Davis,sarah.davis55@company.co.ke,+254535670789,East,Tablet,Electronics,1,292.23,0.05,277.62,Credit Card,Alice Mwende,Completed
+ORD-1561,2025-10-16,Michael Wanjiku,,+254864633953,North,Keyboard,Accessories,2,33.52,0.1,60.34,,Alice Mwende,Pending
+ORD-1024,2025-04-03,Peter Wanjiku,peter.wanjiku80@company.co.ke,+254923747407,North,Tablet,Electronics,5,296.62,0.1,1334.79,PayPal,Bob Kariuki,Cancelled
+ORD-1499,2025-06-02,James Otieno,,+254151641195,West,Office Chair,Furniture,1,123.87,0.1,111.48,Bank Transfer,Charlie Omondi,Shipped
+ORD-1003,2025-08-06,Mercy Anderson,mercy.anderson77@company.co.ke,+254784801845,East,Webcam,Accessories,2,45.74,0.05,86.91,M-Pesa,Alice Mwende,Shipped
+ORD-1114,2026-03-22,John Otieno,john.otieno37@hotmail.com,+254883920530,West,USB-C Cable,Accessories,1,8.17,0.2,6.54,PayPal,Bob Kariuki,Pending
+ORD-1304,2025-10-12,Esther Kamau,esther.kamau26@gmail.com,+254094515480,North,Printer,Electronics,2,197.41,0.1,343.43,PayPal,Bob Kariuki,Pending
+ORD-1421,2026-04-08,Esther Smith,esther.smith74@hotmail.com,+254489971842,East,Laptop,Electronics,2,933.84,0.0,1867.68,Bank Transfer,Evans Cheruiyot,Completed
+ORD-1048,2025-05-24,Amina Wafula,amina.wafula77@gmail.com,+254993097289,East,Office Chair,Furniture,20,125.74,0.1,2263.32,Cash,,Refunded
+ORD-1153,2025-05-05,Esther Wanjiku,esther.wanjiku10@yahoo.com,,North,Headphones,Accessories,1,56.72,0.0,56.72,M-Pesa,Fiona Wambui,Refunded
+ORD-1083,2025-02-03,Jennifer Wafula,jennifer.wafula89@yahoo.com,+254100676267,South,Headphones,Accessories,1,55.72,0.25,41.79,PayPal,Charlie Omondi,In Progress
+ORD-1462,,Joy Taylor,joy.taylor40@company.co.ke,+254916011241,East,Monitor 24in,Electronics,1,156.69,0.15,133.19,Cash,Diana Ruto,Cancelled
+ORD-1091,2025-02-06,Sarah Jackson,sarah.jackson84@outlook.com,+254465549471,East,USB-C Cable,Accessories,3,8.5,0.25,19.12,Bank Transfer,George Maina,Shipped
+ORD-1318,2026-09-08,Mercy Achieng,mercy.achieng23@yahoo.com,,South,Keyboard,Accessories,5,32.63,0.15,138.68,M-Pesa,Bob Kariuki,Pending
+ORD-1559,2025-09-15,Kevin Anderson,kevin.anderson5@hotmail.com,+254432362216,,Printer,Electronics,1,183.88,0.05,174.69,M-Pesa,Charlie Omondi,Refunded
+ORD-1190,2026-05-14,Elizabeth Wafula,elizabeth.wafula25@hotmail.com,+254276012277,,Headphones,Accessories,2,56.91,0.2,91.06,Cash,Fiona Wambui,Cancelled
+ORD-1423,2026-01-06,Mercy Davis,mercy.davis52@yahoo.com,+254264186965,East,Printer,Electronics,1,205.09,0.0,205.09,,Charlie Omondi,In Progress
+ORD-1537,2025-09-13,Elizabeth Mwangi,elizabeth.mwangi16@outlook.com,+254802730427,North,Office Chair,Furniture,4,114.15,0.2,365.28,Bank Transfer,Charlie Omondi,Pending
+ORD-1295,2025-02-06,Mercy Smith,,+254932064969,East,Headphones,Accessories,2,59.87,0.1,113.75,Credit Card,Fiona Wambui,Pending
+ORD-1044,2025-03-09,Elizabeth Achieng,elizabeth.achieng8@hotmail.com,+254422535841,North,Tablet,Electronics,2,294.65,0.2,471.44,Bank Transfer,Bob Kariuki,Shipped
+ORD-1465,2026-09-28,Collins Otieno,collins.otieno32@company.co.ke,+254306935882,South,Office Chair,Furniture,4,113.83,0.1,210.58,Cash,George Maina,
+ORD-1026,,Daniel Moore,daniel.moore2@company.co.ke,+254549651370,East,Monitor 24in,Electronics,4,152.22,0.25,456.66,Bank Transfer,Diana Ruto,Refunded
+ORD-1039,2026-06-25,Peter Wanjiku,peter.wanjiku68@gmail.com,,West,Keyboard,Accessories,1,31.83,,,PayPal,Bob Kariuki,Cancelled
+ORD-1315,2025-11-22,Patricia Davis,patricia.davis90@hotmail.com,,West,Tablet,Electronics,1,273.82,0.1,217.11,M-Pesa,Diana Ruto,Completed
+ORD-1119,2026-10-07,Patricia Kiptoo,patricia.kiptoo11@company.co.ke,+254225699611,East,Monitor 24in,Electronics,2,161.93,0.1,291.47,Cash,Fiona Wambui,Cancelled
+ORD-1368,2025-08-08,Sarah Njoroge,njoroge.sarah62@company.co.ke,+254319100900,South,Laptop,Electronics,3,804.07,0.1,2170.99,M-Pesa,Diana Ruto,Completed
+ORD-1484,2026-04-14,Brian Moore,brian.moore93@hotmail.com,,South,Smartphone,Electronics,1,460.6,0.0,460.6,PayPal,Fiona Wambui,Shipped
+ORD-1414,2025-09-25,Mercy Odhiambo,mercy.odhiambo83@hotmail.com,+254642036258,South,Webcam,Accessories,1,52.31,0.25,39.23,Cash,Fiona Wambui,Cancelled
+ORD-1332,2025-02-05,Collins Kamau,collins.kamau40@gmail.com,,South,Laptop,Electronics,2,894.63,0.0,1789.26,Cash,Evans Cheruiyot,Completed
+ORD-1404,2025-10-09,Faith Brown,faith.brown19@outlook.com,+254078197543,West,Wireless Mouse,Accessories,1,17.47,0.05,16.6,PayPal,Evans Cheruiyot,Refunded
+ORD-1489,2025-11-07,Sarah Njoroge,sarah.njoroge50@yahoo.com,,West,Monitor 24in,Electronics,1,145.16,0.2,116.13,Credit Card,Diana Ruto,Shipped
+ORD-1035,2026-06-04,Grace Kiptoo,grace.kiptoo57@company.co.ke,+254554665905,East,Tablet,Electronics,5,296.98,0.05,1410.65,Cash,Fiona Wambui,Shipped
+ORD-1095,2025-02-10,Daniel Anderson,daniel.anderson38@company.co.ke,,North,Tablet,Electronics,10,289.84,0.0,2898.4,Bank Transfer,Alice Mwende,Completed
+ORD-1100,2025-04-17,Grace Wafula,,+254452288515,East,USB-C Cable,Accessories,2,8.79,0.05,16.7,M-Pesa,Fiona Wambui,Shipped
+ORD-1221,,Robert Moore,robert.moore94@yahoo.com,+254803396852,South,Keyboard,Accessories,1,32.93,0.0,32.93,Credit Card,George Maina,Completed
+ORD-1536,2025-03-03,Esther Smith,esther.smith13@gmail.com,+254902837727,North,Printer,Electronics,1,204.2,0.2,163.36,M-Pesa,Diana Ruto,Cancelled
+ORD-1298,2026-06-24,Patricia Mutua,,+254600892196,South,Standing Desk,Furniture,1,296.55,0.0,296.55,PayPal,Charlie Omondi,
+ORD-1176,2026-08-30,John Otieno,john.otieno63@gmail.com,+254578529456,North,Smartphone,Electronics,1,379.66,0.15,322.71,Bank Transfer,Diana Ruto,Pending
+ORD-1544,2025-02-25,Robert Davis,robert.davis95@outlook.com,+254726903265,South,Monitor 24in,Electronics,5,173.78,0.0,868.9,Credit Card,Fiona Wambui,Pending
+ORD-1001,2026-10-17,Patricia Smith,patricia.smith90@yahoo.com,+254351161559,West,Keyboard,Accessories,1,36.66,0.1,36.66,Credit Card,Evans Cheruiyot,Shipped
+ORD-1205,2025-03-08,Sarah Kamau,sarah.kamau42@gmail.com,+254418775803,East,Wireless Mouse,Accessories,1,18.25,0.05,17.34,PayPal,,Shipped
+ORD-1210,2025-07-22,Elizabeth Mwangi,elizabeth.mwangi85@outlook.com,+254961122338,South,Monitor 24in,Electronics,3,154.87,0.05,441.38,Bank Transfer,Bob Kariuki,Shipped
+ORD-1069,2025-04-15,Collins Davis,collins.davis8@yahoo.com,,West,Laptop,Electronics,2,824.26,0.0,1648.52,M-Pesa,Evans Cheruiyot,Pending
+ORD-1021,2026-02-15,Joy Thomas,joy.thomas57@outlook.com,+254093248086,North,Smartphone,Electronics,1,405.15,0.2,324.12,Credit Card,Bob Kariuki,Pending
+ORD-1228,2026-05-12,Grace Wafula,grace.wafula60@hotmail.com,+254178333211,North,USB-C Cable,Accessories,2,9.78,0.25,14.67,Debit Card,Diana Ruto,Pending
+ORD-1356,2026-01-14,John Mwangi,john.mwangi67@outlook.com,,South,Monitor 24in,Electronics,3,173.34,0.1,520.02,M-Pesa,Charlie Omondi,Cancelled
+ORD-1496,2026-09-23,Brian Brown,brian.brown17@yahoo.com,+254850761087,South,Wireless Mouse,Accessories,1,18.5,0.25,13.88,M-Pesa,George Maina,Completed
+ORD-1202,2026-04-08,Mary Smith,mary.smith73@hotmail.com,,North,Headphones,Accessories,1,60.19,0.0,60.19,Cash,Evans Cheruiyot,Shipped
+ORD-1526,2026-03-19,Faith Jackson,faith.jackson77@yahoo.com,,West,Standing Desk,Furniture,5,335.56,0.0,1677.8,Bank Transfer,Charlie Omondi,Cancelled
+ORD-1336,2025-01-01,John Odhiambo,john.odhiambo45@yahoo.com,,North,Webcam,Accessories,1,52.06,0.0,52.06,,Fiona Wambui,In Progress
+ORD-1360,2025-09-15,Elizabeth Mwangi,elizabeth.mwangi73@gmail.com,,West,Smartphone,Electronics,2,453.83,0.0,907.66,M-Pesa,Charlie Omondi,Refunded
+ORD-1311,2026-05-29,James Wafula,james.wafula14@hotmail.com,,West,Office Chair,Furniture,5,123.49,0.0,617.45,Credit Card,Diana Ruto,Shipped
+ORD-1428,2026-04-27,Daniel Wanjiku,daniel.wanjiku70@hotmail.com,+254973638318,South,Standing Desk,Furniture,3,309.98,0.0,929.94,PayPal,Evans Cheruiyot,Completed
+ORD-1486,2025-02-24,Samuel Wanjiku,samuel.wanjiku63@outlook.com,,,Wireless Mouse,Accessories,1,18.91,0.0,18.91,M-Pesa,,Completed
+ORD-1006,2025-04-22,Linda Brown,linda.brown52@yahoo.com,+254064746872,South,Standing Desk,Furniture,1,290.38,0.25,217.78,Bank Transfer,Bob Kariuki,Completed
+ORD-1305,2025-10-08,Mercy Johnson,mercy.johnson11@yahoo.com,,,Laptop,Electronics,5,922.69,0.25,3460.09,Credit Card,Fiona Wambui,Cancelled
+ORD-1090,,Peter Achieng,peter.achieng84@outlook.com,,North,Standing Desk,Furniture,1,307.94,,,Cash,Charlie Omondi,Cancelled
+ORD-1294,,Kevin Smith,smith.kevin96@gmail.com,+254528547815,South,Monitor 24in,Electronics,10,162.28,0.25,1217.1,PayPal,Bob Kariuki,In Progress
+ORD-1292,2025-10-28,Patricia Wilson,patricia.wilson11@hotmail.com,,North,USB-C Cable,Accessories,2,9.21,0.0,18.42,PayPal,Fiona Wambui,Pending
+ORD-1148,2025-06-27,Kevin Kamau,kevin.kamau59@company.co.ke,+254692786876,South,Office Chair,Furniture,4,116.65,0.2,373.28,Bank Transfer,Bob Kariuki,Shipped
+ORD-1045,2026-10-19,Jennifer Jackson,jennifer.jackson83@outlook.com,+254647102767,North,Wireless Mouse,Accessories,1,18.45,0.15,15.68,M-Pesa,Alice Mwende,Cancelled
+ORD-1084,2025-08-19,Jennifer Kiptoo,jennifer.kiptoo21@company.co.ke,+254368844431,North,Laptop,Electronics,,819.18,0.0,,Credit Card,,Pending
+ORD-1523,2025-03-06,Joy Kiptoo,joy.kiptoo15@outlook.com,+254785369881,East,Office Chair,Furniture,2,121.5,0.25,182.25,Cash,Bob Kariuki,
+ORD-1047,,Daniel Smith,daniel.smith51@gmail.com,+254852398680,,Office Chair,Furniture,1,114.35,0.15,97.2,Bank Transfer,George Maina,Shipped
+ORD-1007,2026-08-22,Kevin Mutua,kevin.mutua27@outlook.com,+254462475107,South,Printer,Electronics,1,207.51,0.0,207.51,Cash,Evans Cheruiyot,Cancelled
+ORD-1331,2025-11-28,Mary Kamau,mary.kamau20@hotmail.com,,South,Wireless Mouse,Accessories,2,16.66,0.0,33.32,Credit Card,Bob Kariuki,Refunded
+ORD-1129,2025-01-01,Collins Johnson,,+254459334419,North,Headphones,Accessories,1,50.99,0.1,45.89,M-Pesa,Evans Cheruiyot,Refunded
+ORD-1390,2026-09-24,Collins Moore,collins.moore66@outlook.com,+254609441283,East,Monitor 24in,Electronics,2,161.53,0.15,274.6,Credit Card,George Maina,Shipped
+ORD-1563,2025-10-14,Peter Kiptoo,peter.kiptoo28@gmail.com,+254380274148,West,Laptop,Electronics,2,840.06,0.0,1680.12,PayPal,,Cancelled
+ORD-1211,2026-08-25,Michael Thomas,michael.thomas48@hotmail.com,,South,Wireless Mouse,Accessories,1,16.39,0.1,14.75,Cash,Evans Cheruiyot,Pending
+ORD-1283,2025-03-02,Robert Brown,robert.brown62@hotmail.com,+254010783567,South,Tablet,Electronics,1,315.44,0.0,182.27,,,Cancelled
+ORD-1456,2026-07-21,Daniel Davis,daniel.davis4@company.co.ke,+254217028516,West,Office Chair,Furniture,2,126.7,0.25,190.05,Cash,Bob Kariuki,Shipped
+ORD-1229,2025-08-14,Collins Odhiambo,collins.odhiambo56@hotmail.com,+254141115931,North,Webcam,Accessories,1,44.5,0.1,33.38,Bank Transfer,Fiona Wambui,Shipped
+ORD-1154,2025-07-25,Joseph Achieng,joseph.achieng86@gmail.com,+254569087766,South,Standing Desk,Furniture,1,312.52,0.2,250.02,Credit Card,Diana Ruto,Refunded
+ORD-1388,2026-03-20,John Wafula,john.wafula52@company.co.ke,+254595450891,North,Printer,Electronics,2,172.54,0.25,258.81,Credit Card,Bob Kariuki,Shipped
+ORD-1487,2025-10-11,Esther Kamau,esther.kamau45@gmail.com,+254777569198,South,Wireless Mouse,Accessories,5,17.78,0.15,15.11,Bank Transfer,Diana Ruto,Cancelled
+ORD-1508,2026-02-10,Daniel Smith,,+254238502289,East,Webcam,Accessories,1,50.0,0.1,50.0,M-Pesa,Charlie Omondi,Completed
+ORD-1567,2026-07-20,Grace Jackson,grace.jackson24@outlook.com,+254106801770,North,Laptop,Electronics,2,924.8,0.2,1479.68,Cash,Evans Cheruiyot,Cancelled
+ORD-1408,2026-01-01,Joy Kiptoo,joy.kiptoo16@gmail.com,+254546212760,East,Wireless Mouse,Accessories,5,16.55,0.0,16.55,M-Pesa,Fiona Wambui,Completed
+ORD-1374,2026-08-25,Joseph Moore,joseph.moore5@company.co.ke,+254739610290,West,Webcam,Accessories,2,43.46,0.0,86.92,Cash,Fiona Wambui,Shipped
+ORD-1181,2025-11-01,Michael Mwangi,michael.mwangi46@gmail.com,+254857002720,North,Webcam,Accessories,1,51.0,0.2,40.8,Credit Card,George Maina,In Progress
+ORD-1455,2026-01-25,Sarah Otieno,sarah.otieno86@company.co.ke,+254953141961,South,Office Chair,Furniture,1,123.55,0.0,123.55,Bank Transfer,Diana Ruto,In Progress
+ORD-1274,2026-08-04,Brian Njoroge,brian.njoroge40@company.co.ke,+254004254882,South,Laptop,Electronics,2,881.54,0.25,1322.31,Cash,Charlie Omondi,Pending
+ORD-1055,2026-01-24,Linda Davis,linda.davis97@yahoo.com,,North,Wireless Mouse,Accessories,1,19.57,0.0,19.57,M-Pesa,Alice Mwende,In Progress
+ORD-1387,2025-11-02,Patricia Wafula,patricia.wafula33@company.co.ke,,West,Office Chair,Furniture,2,116.97,0.15,198.85,PayPal,Bob Kariuki,In Progress
+ORD-1214,2026-04-18,Amina Otieno,amina.otieno55@company.co.ke,+254845909022,South,Keyboard,Accessories,2,38.09,0.2,60.94,Bank Transfer,Fiona Wambui,Pending
+ORD-1180,2025-02-27,Kevin Thomas,thomas.kevin89@gmail.com,+254486451837,,Smartphone,Electronics,1,413.6,0.05,392.92,Debit Card,George Maina,Pending
+ORD-1446,2026-01-25,John Smith,john.smith40@company.co.ke,+254041202706,South,Keyboard,Accessories,3,35.48,0.15,90.47,Bank Transfer,Charlie Omondi,Shipped
+ORD-1094,2025-09-19,Joy Thomas,joy.thomas80@outlook.com,+254189141173,North,Headphones,Accessories,20,56.78,0.0,1135.6,Cash,Diana Ruto,Completed
+ORD-1082,,Amina Mwangi,amina.mwangi84@company.co.ke,+254895392644,North,USB-C Cable,Accessories,1,8.37,0.0,8.37,Bank Transfer,Bob Kariuki,Shipped
+ORD-1474,2026-07-28,Joseph Wilson,,,South,Monitor 24in,Electronics,1,146.85,0.0,146.85,Credit Card,George Maina,Completed
+ORD-1201,2025-09-22,Grace Wanjiku,grace.wanjiku32@gmail.com,+254249671832,West,Keyboard,Accessories,4,35.6,0.25,106.8,Bank Transfer,Charlie Omondi,Shipped
+ORD-1476,,Faith Taylor,,+254104502589,South,Headphones,Accessories,1,58.93,0.15,50.09,Debit Card,Bob Kariuki,Cancelled
+ORD-1506,2025-12-11,Kevin Jackson,kevin.jackson94@yahoo.com,,East,Wireless Mouse,Accessories,1,16.24,0.1,14.62,Bank Transfer,Charlie Omondi,Completed
+ORD-1042,2026-09-22,Peter Odhiambo,peter.odhiambo48@company.co.ke,+254928565431,South,Laptop,Electronics,1,873.38,0.15,742.37,Debit Card,Evans Cheruiyot,Pending
+ORD-1192,2025-12-14,Joseph Kiptoo,joseph.kiptoo64@company.co.ke,+254005452280,East,Monitor 24in,Electronics,3,156.49,0.2,375.58,Cash,Bob Kariuki,Pending
+ORD-1378,2026-02-09,James Brown,james.brown54@gmail.com,,South,USB-C Cable,Accessories,2,9.19,0.1,17.46,PayPal,Diana Ruto,Cancelled
+ORD-1448,2026-04-08,Brian Taylor,brian.taylor66@gmail.com,+254683176417,East,Monitor 24in,Electronics,3,155.87,0.15,397.47,Bank Transfer,Alice Mwende,Cancelled
+ORD-1400,2025-02-26,Elizabeth Kamau,elizabeth.kamau15@outlook.com,+254551293913,North,Office Chair,Furniture,20,114.74,0.2,1835.84,Debit Card,Evans Cheruiyot,Shipped
+ORD-1554,2025-06-13,Sarah Johnson,sarah.johnson71@company.co.ke,,East,USB-C Cable,Accessories,1,8.84,0.0,8.84,Cash,Charlie Omondi,Completed
+ORD-1111,2025-06-24,Linda Taylor,linda.taylor13@hotmail.com,+254908811729,South,Headphones,Accessories,4,51.5,0.1,185.4,Bank Transfer,Evans Cheruiyot,Shipped
+ORD-1157,2026-02-16,Amina Wanjiku,amina.wanjiku49@hotmail.com,,North,Headphones,Accessories,2,53.04,0.05,100.78,Credit Card,Evans Cheruiyot,Pending
+ORD-1087,2026-03-01,Robert Kamau,robert.kamau88@hotmail.com,,North,Headphones,Accessories,4,59.84,0.0,239.36,Debit Card,Bob Kariuki,Cancelled
+ORD-1399,2026-05-22,Daniel Kiptoo,kiptoo.daniel77@gmail.com,+254927788519,,Webcam,Accessories,2,51.84,0.0,103.68,Bank Transfer,Charlie Omondi,Completed
+ORD-1300,2025-09-13,John Kamau,john.kamau70@company.co.ke,,North,Standing Desk,Furniture,2,331.06,0.05,629.01,Credit Card,Charlie Omondi,Pending
+ORD-1338,2025-10-10,David Mutua,david.mutua49@hotmail.com,+254609191911,North,Webcam,Accessories,4,52.64,0.0,210.56,Debit Card,Fiona Wambui,Completed
+ORD-1570,2025-06-23,Mary Thomas,mary.thomas29@hotmail.com,+254333202351,North,Tablet,Electronics,5,303.9,0.0,1519.5,M-Pesa,Charlie Omondi,Completed
+ORD-1247,2026-05-06,John Anderson,john.anderson93@gmail.com,+254091660100,South,Wireless Mouse,Accessories,4,16.83,0.25,50.49,Bank Transfer,Diana Ruto,Completed
+ORD-1527,2025-06-18,Elizabeth Johnson,johnson.elizabeth34@gmail.com,+254648455939,West,Wireless Mouse,Accessories,1,19.48,0.2,15.58,M-Pesa,Fiona Wambui,Completed
+ORD-1137,2026-04-18,Jennifer Taylor,jennifer.taylor59@yahoo.com,,West,Laptop,Electronics,3,918.62,0.25,2066.89,Credit Card,Alice Mwende,Completed
+ORD-1539,2025-01-22,Mercy Taylor,mercy.taylor66@outlook.com,+254647704130,,Printer,Electronics,20,200.98,0.2,3215.68,PayPal,Diana Ruto,Cancelled
+ORD-1498,2026-09-15,Elizabeth Odhiambo,elizabeth.odhiambo32@company.co.ke,+254804674130,South,USB-C Cable,Accessories,2,9.31,0.0,18.62,Cash,Diana Ruto,Cancelled
+ORD-1010,2025-07-17,Grace Wilson,grace.wilson50@gmail.com,,East,Smartphone,Electronics,10,401.45,0.2,3211.6,M-Pesa,Charlie Omondi,Shipped
+ORD-1089,2025-10-08,Brian Kiptoo,,,East,Webcam,Accessories,5,49.74,0.05,236.27,Bank Transfer,Charlie Omondi,In Progress
+ORD-1208,2025-09-20,Brian Taylor,brian.taylor67@gmail.com,,North,Headphones,Accessories,2,,,104.34,Bank Transfer,Charlie Omondi,Refunded
+ORD-1070,2025-05-10,Esther Kamau,esther.kamau59@outlook.com,+254017518636,West,Tablet,Electronics,1,284.85,0.2,227.88,Cash,Fiona Wambui,Shipped
+ORD-1245,2025-03-18,Jennifer Kiptoo,jennifer.kiptoo71@outlook.com,,South,Office Chair,Furniture,2,117.37,0.1,211.27,Credit Card,Charlie Omondi,Cancelled
+ORD-1407,2026-03-28,Esther Kamau,esther.kamau96@hotmail.com,+254074820736,North,Keyboard,Accessories,1,32.18,0.1,28.96,Debit Card,Alice Mwende,
+ORD-1566,2025-09-05,Lucy Odhiambo,lucy.odhiambo16@hotmail.com,,West,Wireless Mouse,Accessories,2,19.3,0.0,38.6,Debit Card,Charlie Omondi,Pending
+ORD-1224,2025-12-23,Lucy Anderson,lucy.anderson85@hotmail.com,,South,USB-C Cable,Accessories,3,9.27,0.1,22.25,Bank Transfer,Fiona Wambui,Pending
+ORD-1359,2026-02-01,Amina Mutua,amina.mutua90@gmail.com,,West,Keyboard,Accessories,3,34.97,0.0,104.91,PayPal,Evans Cheruiyot,In Progress
+ORD-1165,2026-09-26,Jennifer Thomas,jennifer.thomas69@yahoo.com,+254672752088,South,Wireless Mouse,Accessories,4,18.69,0.0,74.76,Cash,Charlie Omondi,Shipped
+ORD-1397,2026-02-03,Daniel Wilson,daniel.wilson47@yahoo.com,+254488112103,East,Webcam,Accessories,1,49.78,0.0,49.78,Credit Card,Diana Ruto,Shipped
+ORD-1088,2025-11-07,Elizabeth Odhiambo,elizabeth.odhiambo48@hotmail.com,+254214862890,South,Tablet,Electronics,3,328.35,0.05,935.8,Cash,,Pending
+ORD-1562,2026-05-26,Peter Odhiambo,peter.odhiambo76@yahoo.com,+254815542609,North,Wireless Mouse,Accessories,2,19.15,0.2,30.64,Credit Card,Diana Ruto,Cancelled
+ORD-1379,,Daniel Wafula,daniel.wafula33@gmail.com,+254498355393,West,Monitor 24in,Electronics,5,159.04,0.25,596.4,Bank Transfer,Diana Ruto,Shipped
+ORD-1425,2026-05-31,Michael Otieno,michael.otieno57@hotmail.com,+254053440777,North,Keyboard,Accessories,4,33.84,0.0,135.36,PayPal,Bob Kariuki,Cancelled
+ORD-1099,2026-07-15,Lucy Moore,lucy.moore16@hotmail.com,+254982708086,North,Laptop,Electronics,5,848.71,0.2,3394.84,Debit Card,Diana Ruto,Completed
+ORD-1272,2025-07-01,David Otieno,david.otieno95@outlook.com,+254584745705,West,Laptop,Electronics,2,929.82,0.0,1859.64,M-Pesa,George Maina,Refunded
+ORD-1270,2026-04-17,Jennifer Odhiambo,jennifer.odhiambo52@yahoo.com,+254978610313,North,Webcam,Accessories,2,46.58,0.0,93.16,Cash,Fiona Wambui,Pending
+ORD-1377,2025-01-12,Brian Johnson,brian.johnson19@gmail.com,+254217819236,East,Laptop,Electronics,1,878.2,0.0,878.2,PayPal,,Cancelled
+ORD-1184,2025-09-20,John Wanjiku,john.wanjiku60@outlook.com,+254862415027,North,Laptop,Electronics,1,804.92,0.15,684.18,Debit Card,Bob Kariuki,Pending
+ORD-1402,2026-08-06,Esther Wanjiku,esther.wanjiku31@hotmail.com,+254638452696,South,Laptop,Electronics,2,888.89,0.0,1777.78,Debit Card,Fiona Wambui,In Progress
+ORD-1545,2026-07-25,James Kamau,james.kamau94@outlook.com,+254647868623,North,USB-C Cable,Accessories,4,8.75,0.15,29.75,Bank Transfer,George Maina,Pending
+ORD-1564,2026-06-25,Grace Kamau,grace.kamau52@hotmail.com,+254592386879,West,Wireless Mouse,Accessories,2,19.2,0.0,38.4,M-Pesa,Fiona Wambui,Shipped
+ORD-1267,2025-12-12,Mercy Smith,mercy.smith80@outlook.com,,East,Smartphone,Electronics,4,412.87,0.1,1486.33,Bank Transfer,George Maina,Completed
+ORD-1553,2026-05-19,Robert Odhiambo,robert.odhiambo45@company.co.ke,+254224197687,South,Printer,Electronics,10,174.16,0.2,1393.28,Cash,Evans Cheruiyot,In Progress
+ORD-1519,2025-03-05,James Moore,james.moore79@company.co.ke,+254900768627,South,Tablet,Electronics,1,290.2,0.2,232.16,Credit Card,Charlie Omondi,Pending
+ORD-1282,2026-10-03,Grace Otieno,grace.otieno10@outlook.com,+254898469081,West,Wireless Mouse,Accessories,4,17.27,0.0,69.08,Credit Card,Alice Mwende,Cancelled
+ORD-1444,2025-01-06,Sarah Taylor,sarah.taylor15@gmail.com,+254111661220,North,Smartphone,Electronics,1,427.85,0.0,427.85,M-Pesa,Diana Ruto,Shipped
+ORD-1297,2026-05-13,Collins Davis,collins.davis9@hotmail.com,+254583286342,South,Laptop,Electronics,1,834.67,0.0,834.67,Cash,George Maina,Completed
+ORD-1479,2025-11-19,David Otieno,,+254259479507,West,Laptop,Electronics,5,878.37,0.0,4391.85,PayPal,Fiona Wambui,Refunded
+ORD-1349,2025-02-12,Esther Kiptoo,esther.kiptoo34@hotmail.com,,South,Tablet,Electronics,1,308.26,0.0,308.26,Cash,Diana Ruto,Refunded
+ORD-1170,2025-08-12,Robert Mutua,robert.mutua4@outlook.com,,West,Keyboard,Accessories,4,35.41,0.0,141.64,Cash,Evans Cheruiyot,Completed
+ORD-1059,2025-02-19,Joy Smith,joy.smith69@outlook.com,,South,Webcam,Accessories,1,49.99,0.0,49.99,Credit Card,Diana Ruto,Shipped
+ORD-1367,2025-02-06,Michael Davis,michael.davis34@outlook.com,+254707986321,South,Laptop,Electronics,1,778.71,0.15,661.9,M-Pesa,George Maina,Pending
+ORD-1098,2026-03-31,Sarah Kiptoo,sarah.kiptoo47@outlook.com,+254758997571,North,Standing Desk,Furniture,2,286.36,0.25,429.54,,Evans Cheruiyot,Pending
+ORD-1569,2025-07-04,Daniel Otieno,daniel.otieno46@outlook.com,+254499507088,North,Headphones,Accessories,1,53.76,0.15,45.7,PayPal,Diana Ruto,Completed
+ORD-1441,2026-01-08,Esther Davis,esther.davis74@outlook.com,+254912799702,East,Printer,Electronics,1,192.13,0.1,172.92,PayPal,Alice Mwende,Refunded
+ORD-1175,2025-11-07,Esther Mwangi,esther.mwangi42@outlook.com,+254255905616,West,Wireless Mouse,Accessories,1,17.6,0.0,17.6,Bank Transfer,Diana Ruto,Pending
+ORD-1241,2025-09-30,Patricia Taylor,patricia.taylor87@gmail.com,+254906744716,West,Standing Desk,Furniture,4,323.29,0.15,1099.19,Cash,Evans Cheruiyot,Pending
+ORD-1204,2026-01-02,Grace Mwangi,grace.mwangi47@company.co.ke,+254930361498,South,Tablet,Electronics,20,277.49,0.15,4717.33,Bank Transfer,George Maina,Completed
+ORD-1392,2026-03-15,Kevin Otieno,,+254903267149,West,Tablet,Electronics,3,329.51,0.0,988.53,Bank Transfer,Charlie Omondi,Shipped
+ORD-1532,2026-08-15,James Thomas,james.thomas93@hotmail.com,+254285759582,West,Webcam,Accessories,3,44.77,0.0,134.31,Credit Card,George Maina,Refunded
+ORD-1442,2026-06-24,Kevin Wanjiku,,,South,Tablet,Electronics,5,289.61,0.05,1375.65,Bank Transfer,Bob Kariuki,Completed
+ORD-1043,2026-04-02,Michael Wafula,michael.wafula92@yahoo.com,+254258313237,West,Standing Desk,Furniture,1,287.42,0.0,287.42,M-Pesa,Evans Cheruiyot,Completed
+ORD-1505,2026-06-23,Joy Thomas,joy.thomas14@yahoo.com,+254972021707,South,Keyboard,Accessories,1,33.8,0.2,27.04,Cash,George Maina,Cancelled
+ORD-1495,2026-03-12,James Wafula,james.wafula23@company.co.ke,,West,Headphones,Accessories,3,50.86,0.05,144.95,M-Pesa,Charlie Omondi,Cancelled
+ORD-1310,2026-03-24,John Davis,john.davis98@outlook.com,,South,Printer,Electronics,4,185.22,0.25,555.66,,George Maina,Cancelled
+ORD-1185,2026-09-20,Joy Odhiambo,joy.odhiambo6@company.co.ke,+254877712151,South,Office Chair,Furniture,5,115.57,0.25,433.39,M-Pesa,Bob Kariuki,In Progress
+ORD-1113,2026-08-23,David Odhiambo,david.odhiambo96@gmail.com,+254213865890,South,Office Chair,Furniture,2,122.69,0.2,196.3,,Diana Ruto,Shipped
+ORD-1330,2026-04-03,Faith Achieng,faith.achieng59@gmail.com,+254661554164,North,Office Chair,Furniture,2,110.99,0.0,221.98,M-Pesa,Evans Cheruiyot,Pending
+ORD-1261,2025-09-05,James Taylor,james.taylor94@company.co.ke,+254826312819,East,Laptop,Electronics,1,828.65,0.15,704.35,M-Pesa,Evans Cheruiyot,Pending
+ORD-1242,2025-09-11,Samuel Taylor,samuel.taylor49@gmail.com,+254335670860,South,Tablet,Electronics,4,276.18,0.0,1104.72,PayPal,Diana Ruto,Completed
+ORD-1514,2026-09-19,Joy Wilson,joy.wilson46@yahoo.com,,West,Webcam,Accessories,2,45.67,0.0,91.34,Credit Card,Diana Ruto,In Progress
+ORD-1078,2025-10-26,David Wilson,david.wilson58@yahoo.com,+254112490352,West,Office Chair,Furniture,3,125.65,0.15,320.41,Credit Card,Alice Mwende,Completed
+ORD-1158,2026-03-03,Esther Anderson,esther.anderson68@gmail.com,+254883734031,West,Keyboard,Accessories,1,33.4,0.25,25.05,Credit Card,Diana Ruto,In Progress
+ORD-1135,2025-01-31,Joy Wilson,joy.wilson18@company.co.ke,+254526772233,South,Office Chair,Furniture,10,115.28,0.1,1037.52,PayPal,Alice Mwende,Pending
+ORD-1136,2025-07-29,John Mwangi,john.mwangi67@gmail.com,+254038860868,West,Standing Desk,Furniture,5,309.38,0.15,1314.87,PayPal,Evans Cheruiyot,Pending
+ORD-1384,2026-02-03,Sarah Moore,sarah.moore49@gmail.com,+254121980418,North,Laptop,Electronics,2,888.11,0.2,1420.98,PayPal,Evans Cheruiyot,Pending
+ORD-1478,2025-12-27,John Moore,john.moore60@gmail.com,,North,Wireless Mouse,Accessories,1,16.86,0.0,16.86,PayPal,Bob Kariuki,Pending
+ORD-1268,2025-09-23,Mary Wanjiku,mary.wanjiku68@hotmail.com,+254745731441,East,Monitor 24in,Electronics,1,154.54,0.2,123.63,M-Pesa,Diana Ruto,Completed
+ORD-1144,2026-09-30,Daniel Mutua,daniel.mutua23@company.co.ke,+254795453817,East,Printer,Electronics,2,183.1,0.0,366.2,PayPal,Alice Mwende,Refunded
+ORD-1473,2026-06-09,Sarah Otieno,sarah.otieno64@outlook.com,+254001635640,East,Tablet,Electronics,5,324.8,0.1,1461.6,M-Pesa,George Maina,Completed
+ORD-1497,2025-07-24,Grace Johnson,grace.johnson69@outlook.com,,South,Standing Desk,Furniture,1,303.58,0.15,258.04,Debit Card,Fiona Wambui,
+ORD-1453,2026-03-18,Samuel Kamau,samuel.kamau48@yahoo.com,+254989897211,North,Standing Desk,Furniture,1,307.57,0.0,307.57,Bank Transfer,Evans Cheruiyot,In Progress
+ORD-1530,2026-06-07,Daniel Smith,daniel.smith23@outlook.com,+254048625152,South,Smartphone,Electronics,2,413.39,0.0,826.78,M-Pesa,Bob Kariuki,Pending
+ORD-1051,2026-07-02,Collins Johnson,collins.johnson65@yahoo.com,+254152742054,West,Wireless Mouse,Accessories,2,19.22,0.0,38.44,M-Pesa,Fiona Wambui,Cancelled
+ORD-1244,2026-07-14,Joseph Wilson,joseph.wilson54@company.co.ke,+254029424090,North,Standing Desk,Furniture,20,291.52,0.0,5830.4,PayPal,Fiona Wambui,Shipped
+ORD-1307,2025-11-12,Samuel Brown,samuel.brown47@hotmail.com,,South,Tablet,Electronics,1,273.2,0.1,245.88,M-Pesa,Diana Ruto,Shipped
+ORD-1108,2025-02-01,Sarah Jackson,,,West,Headphones,Accessories,1,49.9,0.1,44.91,PayPal,Diana Ruto,Refunded
+ORD-1143,2025-11-14,Joy Wilson,joy.wilson67@gmail.com,+254094353344,South,Smartphone,Electronics,4,456.79,0.0,1827.16,Cash,Alice Mwende,Completed
+ORD-1215,2026-02-05,John Thomas,thomas.john9@hotmail.com,+254025662128,East,Standing Desk,Furniture,1,314.31,0.25,235.73,Debit Card,Diana Ruto,Pending
+ORD-1278,2026-09-24,Patricia Taylor,patricia.taylor60@gmail.com,+254047196094,South,Laptop,Electronics,1,904.15,0.05,858.94,Credit Card,Charlie Omondi,Completed
+ORD-1097,2026-03-28,Mary Otieno,mary.otieno7@hotmail.com,+254877217535,East,USB-C Cable,Accessories,1,9.66,0.05,9.18,PayPal,Bob Kariuki,Refunded
+ORD-1326,2025-06-14,Amina Anderson,amina.anderson15@outlook.com,+254156229493,West,Headphones,Accessories,2,60.18,0.0,120.36,Bank Transfer,Charlie Omondi,Shipped
+ORD-1011,2025-11-13,Samuel Taylor,,+254214895134,West,Tablet,Electronics,1,277.64,0.2,222.11,,Evans Cheruiyot,Completed
+ORD-1364,2025-10-07,Amina Anderson,amina.anderson4@gmail.com,+254157276829,North,Headphones,Accessories,5,51.7,0.05,245.57,PayPal,Charlie Omondi,Refunded
+ORD-1340,2025-12-08,Brian Wafula,brian.wafula15@gmail.com,+254884882691,West,Keyboard,Accessories,1,33.64,0.0,46.64,Debit Card,George Maina,Completed
+ORD-1236,2025-10-08,James Wanjiku,wanjiku.james41@yahoo.com,+254588967924,South,Keyboard,Accessories,2,32.24,0.0,64.48,Credit Card,Charlie Omondi,Pending
+ORD-1363,2025-10-15,Daniel Wilson,daniel.wilson60@company.co.ke,+254417634250,South,USB-C Cable,Accessories,3,9.72,0.15,24.79,,Bob Kariuki,Completed
+ORD-1065,2026-07-04,Joseph Otieno,joseph.otieno89@hotmail.com,+254071461125,West,Keyboard,Accessories,3,33.99,0.0,101.97,PayPal,Diana Ruto,Refunded
+ORD-1109,2025-08-26,John Odhiambo,odhiambo.john47@company.co.ke,+254184638655,West,Laptop,Electronics,3,805.65,0.1,2175.25,,Evans Cheruiyot,Shipped
+ORD-1171,2026-03-12,Esther Wanjiku,esther.wanjiku26@hotmail.com,+254124955289,North,Standing Desk,Furniture,4,281.64,0.0,1126.56,Bank Transfer,George Maina,Pending
+ORD-1196,2025-08-07,John Mutua,john.mutua7@gmail.com,,North,Printer,Electronics,1,195.16,0.0,195.16,M-Pesa,Charlie Omondi,Pending
+ORD-1063,2026-08-09,Lucy Mwangi,lucy.mwangi1@outlook.com,+254965756924,South,Wireless Mouse,Accessories,1,17.28,0.25,12.96,PayPal,Evans Cheruiyot,Cancelled
+ORD-1277,2026-06-08,Collins Johnson,collins.johnson67@gmail.com,+254708760146,South,Printer,Electronics,1,199.13,0.25,149.35,Bank Transfer,Alice Mwende,Refunded
+ORD-1141,2026-03-01,Peter Johnson,peter.johnson87@outlook.com,,East,Printer,Electronics,4,179.07,0.05,882.46,M-Pesa,Alice Mwende,Completed
+ORD-1323,2026-10-12,John Brown,john.brown97@outlook.com,+254258784448,West,Standing Desk,Furniture,1,291.24,0.05,276.68,Cash,Evans Cheruiyot,Completed
+ORD-1546,2025-01-25,Lucy Davis,lucy.davis51@yahoo.com,+254235348486,North,Webcam,Accessories,,,0.0,88.1,Credit Card,George Maina,Cancelled
+ORD-1163,2026-07-07,Patricia Anderson,patricia.anderson58@outlook.com,+254137116241,East,Headphones,Accessories,5,57.23,0.05,271.84,PayPal,Evans Cheruiyot,In Progress
+ORD-1005,2026-01-18,Faith Mutua,faith.mutua74@hotmail.com,+254631165667,South,Keyboard,Accessories,1,33.87,0.05,32.18,Bank Transfer,Bob Kariuki,Cancelled
+ORD-1460,2025-07-04,Mary Anderson,mary.anderson13@yahoo.com,,East,Keyboard,Accessories,3,34.17,0.0,102.51,Cash,Charlie Omondi,Completed
+ORD-1124,2026-04-30,Grace Njoroge,grace.njoroge32@company.co.ke,,East,Wireless Mouse,Accessories,3,16.35,0.0,49.05,Credit Card,Bob Kariuki,In Progress
+ORD-1436,2025-01-07,David Moore,david.moore69@company.co.ke,,West,Printer,Electronics,2,203.55,0.15,346.04,PayPal,Evans Cheruiyot,Pending
+ORD-1027,2025-11-06,Mercy Taylor,mercy.taylor63@gmail.com,,North,Laptop,Electronics,10,816.74,0.25,6125.55,PayPal,Fiona Wambui,Refunded
+ORD-1146,2026-03-18,Peter Jackson,peter.jackson64@outlook.com,,West,Printer,Electronics,3,177.58,0.0,532.74,Bank Transfer,George Maina,In Progress
+ORD-1106,2026-07-21,Daniel Kamau,daniel.kamau86@yahoo.com,,East,Laptop,Electronics,2,831.99,0.0,1663.98,Bank Transfer,Evans Cheruiyot,Shipped
+ORD-1393,2025-09-24,Jennifer Mutua,jennifer.mutua86@outlook.com,+254220109121,East,Headphones,Accessories,1,52.62,0.2,42.1,M-Pesa,George Maina,Pending
+ORD-1258,2025-06-14,Esther Taylor,esther.taylor64@yahoo.com,,North,Tablet,Electronics,2,319.38,0.05,606.82,,Alice Mwende,In Progress
+ORD-1409,2025-08-05,John Kamau,john.kamau26@gmail.com,+254871912038,East,Office Chair,Furniture,1,127.5,0.1,114.75,Bank Transfer,Charlie Omondi,Completed
+ORD-1521,2026-06-26,Kevin Wilson,kevin.wilson32@outlook.com,+254797617815,West,Tablet,Electronics,10,271.19,0.25,2033.93,Bank Transfer,Evans Cheruiyot,Refunded
+ORD-1155,2025-05-05,Sarah Thomas,sarah.thomas14@company.co.ke,+254173203093,North,USB-C Cable,Accessories,1,8.65,0.0,8.65,PayPal,Diana Ruto,Refunded
+ORD-1327,2025-10-26,Esther Smith,esther.smith16@yahoo.com,+254708085096,East,Smartphone,Electronics,5,436.74,0.15,1856.14,PayPal,Charlie Omondi,Completed
+ORD-1485,2025-04-07,Peter Wanjiku,,+254789318692,North,Printer,Electronics,2,191.35,0.15,325.29,M-Pesa,Evans Cheruiyot,Pending
+ORD-1281,2026-01-22,Robert Jackson,,+254152873397,South,Keyboard,Accessories,1,34.56,0.1,31.1,M-Pesa,George Maina,Cancelled
+ORD-1434,2026-06-01,Patricia Thomas,patricia.thomas74@hotmail.com,+254797203859,East,USB-C Cable,Accessories,2,,0.25,,PayPal,Bob Kariuki,Cancelled
+ORD-1132,2026-10-01,Robert Kiptoo,,+254487920698,North,Keyboard,Accessories,1,34.12,0.0,34.12,M-Pesa,Diana Ruto,Refunded
+ORD-1411,2026-04-17,Jennifer Odhiambo,jennifer.odhiambo83@hotmail.com,+254902556184,North,USB-C Cable,Accessories,1,9.48,0.1,9.48,M-Pesa,Diana Ruto,Shipped
+ORD-1238,,Kevin Mutua,kevin.mutua78@gmail.com,+254832152850,North,Webcam,Accessories,5,49.9,0.2,199.6,Credit Card,George Maina,Shipped
+ORD-1382,2026-09-11,Sarah Odhiambo,sarah.odhiambo53@yahoo.com,+254223410346,South,USB-C Cable,Accessories,4,8.37,0.15,28.46,Cash,Charlie Omondi,Refunded
+ORD-1494,2026-02-25,Amina Kamau,amina.kamau69@company.co.ke,,West,Standing Desk,Furniture,2,287.19,0.1,459.5,PayPal,Fiona Wambui,Completed
+ORD-1103,2026-06-18,John Mutua,john.mutua83@yahoo.com,+254056164840,South,Printer,Electronics,2,174.49,0.05,331.53,Bank Transfer,Alice Mwende,In Progress
+ORD-1235,2025-09-24,Grace Mwangi,grace.mwangi56@outlook.com,+254314181861,South,Smartphone,Electronics,10,434.83,0.0,4348.3,M-Pesa,Evans Cheruiyot,Pending
+ORD-1458,2025-01-01,Amina Mwangi,amina.mwangi25@gmail.com,,West,Laptop,Electronics,5,819.61,0.0,4098.05,Bank Transfer,Evans Cheruiyot,Completed
+ORD-1406,2025-07-11,Patricia Njoroge,patricia.njoroge69@yahoo.com,+254801192360,West,Office Chair,Furniture,1,127.31,0.1,120.94,Credit Card,George Maina,Shipped
+ORD-1186,2026-08-23,Michael Jackson,michael.jackson59@gmail.com,,North,Laptop,Electronics,2,862.03,0.2,1379.25,M-Pesa,,Completed
+ORD-1101,2025-10-20,Peter Smith,peter.smith79@gmail.com,+254386384066,South,Laptop,Electronics,2,774.02,0.0,1548.04,Bank Transfer,,Refunded
+ORD-1351,2025-03-13,Linda Wafula,,,North,Printer,Electronics,1,191.79,0.15,163.02,Bank Transfer,Alice Mwende,Cancelled
+ORD-1459,2026-02-15,Faith Thomas,faith.thomas51@hotmail.com,+254486941559,South,Monitor 24in,Electronics,1,152.67,0.0,152.67,,George Maina,In Progress
+ORD-1209,2026-09-07,Esther Wilson,esther.wilson95@outlook.com,+254050150812,East,Headphones,Accessories,5,56.28,0.1,450.24,M-Pesa,Bob Kariuki,Pending
+ORD-1096,2025-02-16,James Kamau,james.kamau90@yahoo.com,+254216979729,North,Wireless Mouse,Accessories,1,19.42,0.1,17.48,,Fiona Wambui,Cancelled
+ORD-1275,2025-08-13,Mary Anderson,mary.anderson54@yahoo.com,+254149782661,West,Keyboard,Accessories,4,35.96,0.2,115.07,Debit Card,Bob Kariuki,Cancelled
+ORD-1187,2025-03-14,Daniel Wafula,wafula.daniel17@hotmail.com,,North,Office Chair,Furniture,1,113.76,0.2,91.01,PayPal,Diana Ruto,Cancelled
+ORD-1394,2026-05-09,Peter Taylor,peter.taylor91@company.co.ke,+254565920246,South,Webcam,Accessories,3,49.65,0.1,134.06,Debit Card,Diana Ruto,Refunded
+ORD-1016,2025-04-19,Peter Moore,peter.moore44@company.co.ke,+254273545494,,Standing Desk,Furniture,3,306.0,0.1,826.2,M-Pesa,George Maina,Pending
+ORD-1068,2025-07-11,Amina Kiptoo,amina.kiptoo36@gmail.com,+254797881914,West,USB-C Cable,Accessories,10,8.97,0.05,85.22,M-Pesa,,Cancelled
+ORD-1164,2025-01-24,Elizabeth Taylor,elizabeth.taylor76@company.co.ke,+254877492424,West,Printer,Electronics,10,189.01,0.2,1512.08,Credit Card,Charlie Omondi,Completed
+ORD-1285,2025-05-06,Samuel Otieno,samuel.otieno91@company.co.ke,+254132834831,South,Printer,Electronics,1,197.8,0.15,168.13,,Evans Cheruiyot,Refunded
+ORD-1381,2025-03-10,Michael Odhiambo,michael.odhiambo9@gmail.com,+254421630900,West,Standing Desk,Furniture,10,313.14,0.1,2818.26,Cash,Charlie Omondi,Shipped

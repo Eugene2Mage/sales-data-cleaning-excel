@@ -1,0 +1,47 @@
+Issue,Rows Affected,Action
+blank rows,6,deleted
+stray TOTAL row,1,deleted
+repeated orders,50,removed
+category contradicted product,18,corrected from product
+negative prices,8,made positive
+outliers (above 3× typical),4,blanked
+missing,19,left blank
+currency symbols,114,
+negative totals,7,made positive
+"total blank, but qty, price and discount all present",29,filled with qty × price × (1 − discount)
+total disagrees with qty × price × (1 − discount),38,"flagged in recon_status, left unchanged"
+total matches the calculation,404,"verified, no action"
+"total present, one input missing",85,marked for recovery (next step)
+too much missing to check or recover,14,left as is
+"numbers written as words (two, ten)",13,converted to digits
+numbers stored as text (including 3.0),559,converted to real numbers
+negative quantities,20,made positive
+zero quantities,10,blanked
+"impossible quantities (999, 1500)",7,blanked
+"missing (11 originally, plus 17 blanked above)",28,flagged missing in qty_flag
+$ or USD symbols,136,removed
+"comma used as decimal (161,32)",35,changed to a dot
+negative prices,8,made positive
+outliers above 3× the product’s typical price,4,blanked
+missing,19,left blank
+10 percent written as words,24,converted to a real percentage
+percent signs (10%),167,parsed into fractions
+"whole numbers meaning percent (10, 15)",29,divided by 100
+impossible values (150),17,blanked
+missing,37,left blank
+$ or USD symbols,114,removed
+"thousands commas (8,914.00)",19,removed
+negative totals,7,made positive
+"missing qty, solved from total",24,recovered
+"missing unit_price, solved from total",16,recovered
+"missing discount, solved from total",44,recovered
+recovered price implausible (total suspect),1,left blank
+dates in 7 formats ,543,converted 
+imposiible dates,27,blanked
+day/month order infered from pattern,72,flagged
+"missing @, ,com, @@, stray commas, case",76,repaired
+domain lost (ends with @),9,blanked
+missing originally,44,left blank
+7 formats unified to +254XXXXXXXXX,432,standardized
+truncated to 6 digits,71,blanked
+missing,67,left blank
