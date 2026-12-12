@@ -63,4 +63,4 @@ data/       clean_orders.csv (570 rows) and cleaning_log.csv
 images/     dashboard screenshot used as the portfolio preview
 ```
 
-Tools: Excel (cleaning, formulas, PivotTables), Python/pandas (independent checks of every step).
+Tools: Excel (cleaning, formulas, PivotTables)
